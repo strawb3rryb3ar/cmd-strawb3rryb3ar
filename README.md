@@ -234,4 +234,29 @@ Het is mij niet gelukt om de crazy 8 te maken, ging niet zo goed ben een beetje 
 <img width="465" height="132" alt="Screenshot 2026-11-27 070940" src="https://github.com/user-attachments/assets/7019285e-5a79-4fcf-b102-78528b84be69" />
 <p> Mijn site is helaas nog niet responsive, dus hij werkt niet goed als je op de telefoon zit. Dit moet ik nog aanpassen maar ik kom er niet helemaal uit hoe</p>
 
+<h3>Vrijdag 27 november</h3>
 
+ ------------
+<p>retrospect resulaten</p>
+
+ <h3> Maandag </h3>
+<p><b></b>In de les hebben we een analyse gedaan naar cookie cookie concent</p>
+<img width="500" height="375" alt="cookieanalyse" src="https://github.com/user-attachments/assets/f2f73f53-cbe3-4bb8-b6b0-9c1f066b6e1e" />
+<p>In de les hebben we een analyse gedaan naar cookie cookie concent</p>
+<p>Verder moesten we een formulier van Web3forums toevoegen aan onze website/.</p>
+<img width="500" height="250" alt="Screenshot 2026-11-30 143133" src="https://github.com/user-attachments/assets/5e0b33ee-5c89-4a49-8e0d-4bd762b0aaf3" />
+<img width="305" height="50" alt="Screenshot 2026-11-30 143149" src="https://github.com/user-attachments/assets/b9c0dada-9ea8-43e2-b613-30519e4f26a7" />
+
+<p></p>
+<p>Ik had vandaag nog nagevraagd over het light/dark mode probleem maar Justus zij dat dat moeilijke javascript was (voor de system settings) en hij rade dat niet aan en zij dat ik het beter zo kon laten.</p>
+
+<p><b>Checkout</b></p>
+
+<b>Wat zijn HTML landmark role elements?</b>
+<p>antwoord</p>
+
+<b>Wat zijn heading elementen en hoe horen deze 'genest' te worden?</b>
+<p>antwoord</p>
+
+<b>Hoe ga jij met cookies om? Beschrijf jouw beweegredenen en of die zijn veranderd na het volgen van deze workshop.</b>
+<p>Voor de workshop klikte ik vaak op 'niet toestaan' of 'alleen essentiële cookies', na de workshop zou ik misschien naar de cookie instellingen gaan en handmatig die dingen installeren.</p>
