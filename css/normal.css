@@ -34,6 +34,10 @@ html {
   box-sizing: border-box;
 }
 
+nav {
+  display: flex;
+}
+
 img {
   max-width: 300px;
 }
