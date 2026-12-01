@@ -239,7 +239,7 @@ Het is mij niet gelukt om de crazy 8 te maken, ging niet zo goed ben een beetje 
  ------------
 <p>retrospect resulaten</p>
 
- <h3> Maandag </h3>
+ <h3>Maandag 30 nov</h3>
 <p><b></b>In de les hebben we een analyse gedaan naar cookie cookie concent</p>
 <img width="500" height="375" alt="cookieanalyse" src="https://github.com/user-attachments/assets/f2f73f53-cbe3-4bb8-b6b0-9c1f066b6e1e" />
 <p>In de les hebben we een analyse gedaan naar cookie cookie concent</p>
@@ -255,8 +255,18 @@ Het is mij niet gelukt om de crazy 8 te maken, ging niet zo goed ben een beetje 
 <b>Wat zijn HTML landmark role elements?</b>
 <p>antwoord</p>
 
+
+
+
 <b>Wat zijn heading elementen en hoe horen deze 'genest' te worden?</b>
 <p>antwoord</p>
 
 <b>Hoe ga jij met cookies om? Beschrijf jouw beweegredenen en of die zijn veranderd na het volgen van deze workshop.</b>
 <p>Voor de workshop klikte ik vaak op 'niet toestaan' of 'alleen essentiële cookies', na de workshop zou ik misschien naar de cookie instellingen gaan en handmatig die dingen installeren.</p>
+
+
+ <h3>Dinsdag 1 dec</h3>
+
+ <p><b>Practicum formulieren:</b> Ik heb het practicum formulieren thuis gevolgd. Ik heb alle stappen gedaan die beschreven stonden alleen snapte ik niet helemaal wat ik allemaal aan het doen was. Ik denk ook dat ik zomaar wat fouten heb gemaakt in het volgen van de stappen alleen ik zou niet weten waar. Dit is de niet opgemaakte versie, ik zal hem zo mooier proberen te maken.</p> 
+ <img width="947" height="857" alt="Screenshot 2026-12-01 234044" src="https://github.com/user-attachments/assets/1c8e4907-177c-4103-a365-88f8c01f02c9" />
+
