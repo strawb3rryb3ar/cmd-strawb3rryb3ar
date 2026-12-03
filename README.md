@@ -294,6 +294,8 @@ Het is mij niet gelukt om de crazy 8 te maken, ging niet zo goed ben een beetje 
 <p>Nadat ik merkte dat dit niet bepaald fantastisch ging bedacht ik me sinds het Windows is dat er ongetwijfeld wel tutorials online staan, ik had gegoogeld op "Windows 98 css" en natuurlijk stonden er heel veel guides voor. En dus heb ik zo de styling van de Windows 98 toegepast op mijn popover element wat er al gelijk een stuk beter uitzag dan mijn element. Ook heb ik gezorgd dat hij door media query responsive is. Hoewel windows 98 en windows xp wel grote inspiraties zijn ben ik wel van plan later de kleuren te veranderen naar iets wat meer bij mijn site past, maar ik ben wel van plan om de stijl te houden. </p>
 <img width="558" height="389" alt="Screenshot 2026-12-03 222549" src="https://github.com/user-attachments/assets/48459950-0336-495c-abce-451c9dfdc66e" />
 <img width="393" height="351" alt="Screenshot 2026-12-03 225554" src="https://github.com/user-attachments/assets/f9da1c9f-a0fb-4fd8-a659-f06d24b00cb9" />
-
+<p>Ook heb ik een nieuwe schets gemaakt voor wat knoppen die ik aan de zijkant van mijn website wat dan ook pop over elementen worden.
+ <img width="200" height="150" alt="IMG_3083" src="https://github.com/user-attachments/assets/9ecc938a-11d5-4127-a23a-16939d23673a" />
+</p>
 
 
