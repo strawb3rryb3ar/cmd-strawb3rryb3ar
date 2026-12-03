@@ -19,23 +19,34 @@
   <body>
     <header>
       <h1>strawb3rry b3ar</h1>
-      
-  
-  <form>
-    <label for="system-mode">
-      <input type="radio" id="system-mode" name="color-theme" value="auto" checked> auto
-    </label>
-    <label for="light-mode">
-      <input type="radio" id="light-mode" name="color-theme" value="light"> light
-    </label>
-    <label for="dark-mode">
-      <input type="radio" id="dark-mode" name="color-theme" value="dark"> dark
-    </label>
-  </form>
 
-      <nav>
+      <form>
+        <label for="system-mode">
+          <input
+            type="radio"
+            id="system-mode"
+            name="color-theme"
+            value="auto"
+            checked
+          />
+          auto
+        </label>
+        <label for="light-mode">
+          <input
+            type="radio"
+            id="light-mode"
+            name="color-theme"
+            value="light"
+          />
+          light
+        </label>
+        <label for="dark-mode">
+          <input type="radio" id="dark-mode" name="color-theme" value="dark" />
+          dark
+        </label>
+      </form>
 
-      </nav>
+      <nav></nav>
     </header>
 
     <main>
@@ -59,17 +70,26 @@
                   srcset="images/flower1-dark.png"
                   media="(prefers-color-scheme: dark)"
                 />
-                <img src="images/flower1-light.png" alt=""/>
+                <img src="images/flower1-light.png" alt="" />
               </picture>
             </button>
-             </button>
+
             <div id="blueflower" popover>
-              <h2>Art gallary</h2>
-              <img src="images/mizisua.PNG" />
-              <p>this is an illustration of...</p>
-              <button popovertarget="blueflower" popovertargetaction="hide">
-                Close
-              </button>
+              <header class="title-bar">
+                <span class="title">Art gallery</span>
+                <button popovertarget="blueflower" popovertargetaction="hide">
+                  X
+                </button>
+              </header>
+              <div class="content">
+                <h2>Art gallery</h2>
+                <img
+                  src="images/mizisua.PNG"
+                  alt="illustration of Mizi and Sua from Zombie Stage"
+                />
+                <p>this is an illustration of...</p>
+              </div>
+            </div>
           </li>
           <li>
             <button popovertarget="creepyflower" class="flowers">
@@ -85,31 +105,39 @@
               </picture>
             </button>
             <div id="creepyflower" popover>
-              <h2>Art gallary</h2>
-              <img src="images/abyssart.PNG" />
-              <p>this is an illustration of...</p>
-              <button popovertarget="creepyflower" popovertargetaction="hide">
-                Close
-              </button>
+              <header class="title-bar">
+                <span class="title">Art gallery</span>
+                <button popovertarget="creepyflower" popovertargetaction="hide">
+                  X
+                </button>
+              </header>
+              <div class="content">
+                <h2>Art gallery</h2>
+                <img src="images/abyssart.PNG" />
+                <p>this is an illustration of...</p>
+              </div>
             </div>
           </li>
         </ul>
       </nav>
     </main>
-    <footer>        
+    <footer>
       <a href="index.html">Home</a>
-        <a href="https://github.com/account/repo">Learning Log</a></footer>
+      <a href="https://github.com/account/repo">Learning Log</a>
+    </footer>
   </body>
 
-<footer>
-  
-  <form action="https://api.web3forms.com/submit" method="POST">
-  <input type="hidden" name="access_key" value="e5b7c08b-dcff-4563-ba06-f3ab0a76bc64">
-  <input type="text" name="name" required>
-  <input type="email" name="email" required>
-  <textarea name="message" required></textarea>
-  <button type="submit">Submit</button>
-</form></footer>
-
-
+  <footer>
+    <form action="https://api.web3forms.com/submit" method="POST">
+      <input
+        type="hidden"
+        name="access_key"
+        value="e5b7c08b-dcff-4563-ba06-f3ab0a76bc64"
+      />
+      <input type="text" name="name" required />
+      <input type="email" name="email" required />
+      <textarea name="message" required></textarea>
+      <button type="submit">Submit</button>
+    </form>
+  </footer>
 </html>
