@@ -267,6 +267,33 @@ Het is mij niet gelukt om de crazy 8 te maken, ging niet zo goed ben een beetje 
 
  <h3>Dinsdag 1 dec</h3>
 
+ ------------
+
  <p><b>Practicum formulieren:</b> Ik heb het practicum formulieren thuis gevolgd. Ik heb alle stappen gedaan die beschreven stonden alleen snapte ik niet helemaal wat ik allemaal aan het doen was. Ik denk ook dat ik zomaar wat fouten heb gemaakt in het volgen van de stappen alleen ik zou niet weten waar. Dit is de niet opgemaakte versie, ik zal hem zo mooier proberen te maken.</p> 
  <img width="947" height="857" alt="Screenshot 2026-12-01 234044" src="https://github.com/user-attachments/assets/1c8e4907-177c-4103-a365-88f8c01f02c9" />
+
+
+<h3>Woensdag 2 dec</h3>
+
+------------
+
+
+
+<h3>Donderdag 3 dec</h3>
+
+------------
+
+<p><b>Practicum:</b></p>
+
+
+------------
+
+<p><b>Garden updates:</b> Mijn doel vandaag was mijn popovers netter maken aangezien ze niet heel mooi waren. In mijn inspiratie bord heb ik veel oude oude windows elementen. Ik wou graag dat mijn popovers er zo uit gaan zien. Ik probeerde eerst met mijn eigen skills het aan te passen wat niet zo fantastisch ging. Eerste foto is hoe ik begon, 2e is met wat ik zelf probeerde.</p>
+<img width="451" height="212" alt="Screenshot 2026-12-03 213620" src="https://github.com/user-attachments/assets/70ac638a-d140-4ae2-a141-d5649324743a" />
+<img width="371" height="401" alt="Screenshot 2026-12-03 211832" src="https://github.com/user-attachments/assets/e92a1a68-0d31-46a4-8768-016e1400817c" />
+<p>Nadat ik merkte dat dit niet bepaald fantastisch ging bedacht ik me sinds het Windows is dat er ongetwijfeld wel tutorials online staan, ik had gegoogeld op "Windows 98 css" en natuurlijk stonden er heel veel guides voor. En dus heb ik zo de styling van de Windows 98 toegepast op mijn popover element wat er al gelijk een stuk beter uitzag dan mijn element. Ook heb ik gezorgd dat hij door media query responsive is. Hoewel windows 98 en windows xp wel grote inspiraties zijn ben ik wel van plan later de kleuren te verranderen naar iets wat meer bij mijn site past, maar ik ben wel van plan om de stijl te houden. </p>
+<img width="558" height="389" alt="Screenshot 2026-12-03 222549" src="https://github.com/user-attachments/assets/48459950-0336-495c-abce-451c9dfdc66e" />
+<img width="393" height="351" alt="Screenshot 2026-12-03 225554" src="https://github.com/user-attachments/assets/f9da1c9f-a0fb-4fd8-a659-f06d24b00cb9" />
+
+
 
