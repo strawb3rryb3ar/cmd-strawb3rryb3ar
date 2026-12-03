@@ -168,23 +168,9 @@ main {
         inset 1px 1px #808080,
         inset -2px -2px #dfdfdf,
         inset 2px 2px #0a0a0a;
-
-      h2 {
-        text-align: center;
-        margin-top: 0;
-      }
     }
 
     @media (max-width: 600px) {
-      [popover] {
-        border-width: 6px;
-      }
-      [popover] header {
-        height: 30px;
-      }
-      [popover] .content {
-        padding: 12px;
-      }
     }
   }
 }
