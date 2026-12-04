@@ -296,10 +296,14 @@ Het is mij niet gelukt om de crazy 8 te maken, ging niet zo goed ben een beetje 
 <img width="393" height="351" alt="Screenshot 2026-12-03 225554" src="https://github.com/user-attachments/assets/f9da1c9f-a0fb-4fd8-a659-f06d24b00cb9" />
 <p> Met de media query heb ik alleen nog een klein probleempje dat de foto niet zich niet aan het formaat aanpast, maar dit is iets waar ik later na ga kijken.</p>
  <img width="296" height="352" alt="Screenshot 2026-12-03 235752" src="https://github.com/user-attachments/assets/672d1f4c-8286-4e9e-afa0-e1e7bbbb46ff" />
-
-
-
 <p>Ook heb ik een nieuwe schets gemaakt voor wat knoppen die ik aan de zijkant van mijn website wat dan ook pop over elementen worden.</p>
  <img width="200" height="150" alt="IMG_3083" src="https://github.com/user-attachments/assets/9ecc938a-11d5-4127-a23a-16939d23673a" />
 
+
+<h3>Vrijdag 4 dec</h3>
+
+------------
+<p><b>W3C validatie:</b>Ik heb mijn code in de W3C validator gegooid, daaruit heb ik veel info meldingen gekregen ern 3 error meldingen. De meldingen zijn vooral dat ik ben vergeten om een alt tekst bij sommige fotos en dat ik een starter tag heb zonder closing tag. Deze errors zijn vrij makkelijk op te lossen. De info tags zijn dat ik veel onnodige slashes heb gebruikt.</p>
+<img width="862" height="190" alt="Screenshot 2026-12-04 094416" src="https://github.com/user-attachments/assets/1f1bc1a7-99a5-43a7-af49-0e17010ada42" />
+<img width="855" height="323" alt="Screenshot 2026-12-04 094359" src="https://github.com/user-attachments/assets/5dfa1be4-39d3-461e-b5e4-2374af477a03" />
 
