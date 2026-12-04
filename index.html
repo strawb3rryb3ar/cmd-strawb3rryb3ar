@@ -59,7 +59,7 @@
                   srcset="images/sona-dark.png"
                   media="(prefers-color-scheme: dark)"
                 />
-                <img src="images/sona-light.png" />
+                <img src="images/sona-light.png" alt="pixelated character" />
               </picture>
             </button>
           </li>
@@ -70,7 +70,10 @@
                   srcset="images/flower1-dark.png"
                   media="(prefers-color-scheme: dark)"
                 />
-                <img src="images/flower1-light.png" alt="" />
+                <img
+                  src="images/flower1-light.png"
+                  alt="blue pixelated flower"
+                />
               </picture>
             </button>
 
@@ -100,7 +103,7 @@
                 />
                 <img
                   src="images/flower2-light.png"
-                  alt="weird looking flower"
+                  alt="weird looking pixelated flower"
                 />
               </picture>
             </button>
@@ -113,7 +116,10 @@
               </header>
               <div class="content">
                 <h2>Art gallery</h2>
-                <img src="images/abyssart.PNG" />
+                <img
+                  src="images/abyssart.PNG"
+                  alt="illustration of original character"
+                />
                 <p>this is an illustration of...</p>
               </div>
             </div>
@@ -124,20 +130,18 @@
     <footer>
       <a href="index.html">Home</a>
       <a href="https://github.com/account/repo">Learning Log</a>
+
+      <form action="https://api.web3forms.com/submit" method="POST">
+        <input
+          type="hidden"
+          name="access_key"
+          value="e5b7c08b-dcff-4563-ba06-f3ab0a76bc64"
+        />
+        <input type="text" name="name" required />
+        <input type="email" name="email" required />
+        <textarea name="message" required></textarea>
+        <button type="submit">Submit</button>
+      </form>
     </footer>
   </body>
-
-  <footer>
-    <form action="https://api.web3forms.com/submit" method="POST">
-      <input
-        type="hidden"
-        name="access_key"
-        value="e5b7c08b-dcff-4563-ba06-f3ab0a76bc64"
-      />
-      <input type="text" name="name" required />
-      <input type="email" name="email" required />
-      <textarea name="message" required></textarea>
-      <button type="submit">Submit</button>
-    </form>
-  </footer>
 </html>
