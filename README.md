@@ -306,4 +306,5 @@ Het is mij niet gelukt om de crazy 8 te maken, ging niet zo goed ben een beetje 
 <p><b>W3C validatie:</b>Ik heb mijn code in de W3C validator gegooid, daaruit heb ik veel info meldingen gekregen ern 3 error meldingen. De meldingen zijn vooral dat ik ben vergeten om een alt tekst bij sommige fotos en dat ik een starter tag heb zonder closing tag. Deze errors zijn vrij makkelijk op te lossen. De info tags zijn dat ik veel onnodige slashes heb gebruikt.</p>
 <img width="862" height="190" alt="Screenshot 2026-12-04 094416" src="https://github.com/user-attachments/assets/1f1bc1a7-99a5-43a7-af49-0e17010ada42" />
 <img width="855" height="323" alt="Screenshot 2026-12-04 094359" src="https://github.com/user-attachments/assets/5dfa1be4-39d3-461e-b5e4-2374af477a03" />
+<p>Ik heb de alt teksten toegevoegd en ik heb de dubbele footer weg gehaald, toen ik op nieuw keek zag ik dat alle errors zijn opgelost.</p>
 
