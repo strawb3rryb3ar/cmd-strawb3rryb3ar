@@ -60,6 +60,18 @@ header {
   position: right;
 }
 
+.icons {
+  max-width: 20px;
+  background: none;
+  border: none;
+  padding: 0;
+  cursor: pointer;
+}
+
+.icons:hover {
+  transform: translateY(-5px);
+}
+
 /**************************
 * MARK: Footer
 **************************/

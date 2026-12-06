@@ -46,7 +46,34 @@
         </label>
       </form>
 
-      <nav></nav>
+      <button popovertarget="form" class="icons">
+        <picture>
+          <source
+            srcset="images/formicon_light.png"
+            media="(prefers-color-scheme: dark)"
+          />
+          <img src="images/formicon_light.png" alt="form page icon" />
+        </picture>
+      </button>
+      <div id="form" popover>
+        <header class="title-bar">
+          <span class="title">form</span>
+          <button popovertarget="form" popovertargetaction="hide">X</button>
+        </header>
+        <div class="content">
+          <form action="https://api.web3forms.com/submit" method="POST">
+            <input
+              type="hidden"
+              name="access_key"
+              value="e5b7c08b-dcff-4563-ba06-f3ab0a76bc64"
+            />
+            <input type="text" name="name" required />
+            <input type="email" name="email" required />
+            <textarea name="message" required></textarea>
+            <button type="submit">Submit</button>
+          </form>
+        </div>
+      </div>
     </header>
 
     <main>
@@ -130,18 +157,6 @@
     <footer>
       <a href="index.html">Home</a>
       <a href="https://github.com/account/repo">Learning Log</a>
-
-      <form action="https://api.web3forms.com/submit" method="POST">
-        <input
-          type="hidden"
-          name="access_key"
-          value="e5b7c08b-dcff-4563-ba06-f3ab0a76bc64"
-        />
-        <input type="text" name="name" required />
-        <input type="email" name="email" required />
-        <textarea name="message" required></textarea>
-        <button type="submit">Submit</button>
-      </form>
     </footer>
   </body>
 </html>
