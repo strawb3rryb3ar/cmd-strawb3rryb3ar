@@ -237,7 +237,9 @@ Het is mij niet gelukt om de crazy 8 te maken, ging niet zo goed ben een beetje 
 <h3>Vrijdag 27 november</h3>
 
  ------------
-<p>retrospect resulaten</p>
+<p><b>retrospect resulaten</b> Uit het retrospect kwam dat ik wel lekker op weg. En dat ik de focus moet gaan leggen op het responsive maken van mijn website met media queries en grids</p>
+<img width="390" height="110" alt="Screenshot 2026-12-07 103417" src="https://github.com/user-attachments/assets/f7d9e3de-2f95-4785-874c-097f86c75c99" />
+<b>zelfevaluatie </b>
 
  <h3>Maandag 30 nov</h3>
 <p><b></b>In de les hebben we een analyse gedaan naar cookie cookie concent</p>
@@ -253,13 +255,11 @@ Het is mij niet gelukt om de crazy 8 te maken, ging niet zo goed ben een beetje 
 <p><b>Checkout</b></p>
 
 <b>Wat zijn HTML landmark role elements?</b>
-<p>antwoord</p>
-
-
+<p>HTML landmarks zijn semantische HTML-elementen die worden gebruikt om inhoud op een webpagina te categoriseren voor meer toegankelijkheid .</p>
 
 
 <b>Wat zijn heading elementen en hoe horen deze 'genest' te worden?</b>
-<p>antwoord</p>
+<p>Heading elementen zijn titel elementen die zorgen voor de hiërarchie op de pagina. Het nesten van de elementen houd in dat ze op een logische volgorde gebruikt worden.</p>
 
 <b>Hoe ga jij met cookies om? Beschrijf jouw beweegredenen en of die zijn veranderd na het volgen van deze workshop.</b>
 <p>Voor de workshop klikte ik vaak op 'niet toestaan' of 'alleen essentiële cookies', na de workshop zou ik misschien naar de cookie instellingen gaan en handmatig die dingen installeren.</p>
@@ -276,7 +276,7 @@ Het is mij niet gelukt om de crazy 8 te maken, ging niet zo goed ben een beetje 
 <h3>Woensdag 2 dec</h3>
 
 ------------
-
+<p>Vandaag moesten we in de les doormiddel van de screenreader te gebruiken een treinreis bij de ns boeken.</p>
 
 
 <h3>Donderdag 3 dec</h3>
@@ -303,9 +303,31 @@ Het is mij niet gelukt om de crazy 8 te maken, ging niet zo goed ben een beetje 
 <h3>Vrijdag 4 dec</h3>
 
 ------------
+
 <p><b>W3C validatie:</b>Ik heb mijn code in de W3C validator gegooid, daaruit heb ik veel info meldingen gekregen ern 3 error meldingen. De meldingen zijn vooral dat ik ben vergeten om een alt tekst bij sommige fotos en dat ik een starter tag heb zonder closing tag. Deze errors zijn vrij makkelijk op te lossen. De info tags zijn dat ik veel onnodige slashes heb gebruikt.</p>
 <img width="862" height="190" alt="Screenshot 2026-12-04 094416" src="https://github.com/user-attachments/assets/1f1bc1a7-99a5-43a7-af49-0e17010ada42" />
 <img width="855" height="323" alt="Screenshot 2026-12-04 094359" src="https://github.com/user-attachments/assets/5dfa1be4-39d3-461e-b5e4-2374af477a03" />
-<p>Ik heb de alt teksten toegevoegd en ik heb de dubbele footer weg gehaald, toen ik op nieuw keek zag ik dat alle errors zijn opgelost.
+<p>Ik heb de alt teksten toegevoegd en ik heb de dubbele footer weg gehaald, toen ik op nieuw keek zag ik dat alle errors zijn opgelost.</p>
+
+<p><b>Voortgang gesprek: </b>
 Tijdens het voortgang gesprek had ik nog de tip gekregen om van de kleuren die ik gebruik custom properties te maken. En om de naam van "Art Gallery" aan te passen aangezien het nu meer het idee geeft dat er meerdere illustraties op staan. En als tip kreeg ik nog dat ik i.p.v. alleen maar fotos ook tekst kan toevoegen. </p>
+
+------------
+
+<p><b>Practicum:</b></p>
+
+------------
+
+<p><b>Checkout</b></p>
+
+<b>Wat is HTML validatie, waarom is het belangrijk en hoe heb je dat vandaag uitgevoerd?</b>
+<p>HTML validatie is het controleren van je HTML-code op fouten tegen officiële web standaarden. Ik heb het uitgevoerd door mijn code in de W3C validator te stoppen</p>
+<b> Welke dingen vielen je op? </b>
+<p>Het viel mijn op dat de meeste van mijn errors eigenlijk op hetzelfde sloegen, ik was mijn alt tekst vergeten. Voor de rest waren het vooral info meldingen</p>
+<b>Welke feedback heb je ontvangen tijdens het gesprek met je docenten?</b>
+<p>Staat hierboven al vermeld bij 'voortgang gesprek'</p>
+
+<h3>Maandag 7 dec</h3>
+
+------------
 
