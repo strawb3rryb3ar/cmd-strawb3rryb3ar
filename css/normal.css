@@ -79,12 +79,12 @@ textarea {
   font-weight: bold;
 }
 
-.formulier input:focus,
+/* .formulier input:focus,
 textarea:focus,
 button:focus {
   outline: 0.2em solid var(--bg-invalid);
   outline-offset: 0.2em;
-}
+} */
 
 .formulier input:hover,
 textarea:hover,
