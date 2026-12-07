@@ -23,7 +23,7 @@
         <h1>strawb3rry's art garden</h1>
 
         <!-- light dark mode -->
-        <form>
+        <form class="light-dark">
           <label for="system-mode">
             <input
               type="radio"
@@ -68,6 +68,7 @@
             />
           </picture>
         </button>
+
         <!-- popover formulier met form -->
         <div id="form" popover>
           <header class="title-bar">
@@ -75,16 +76,48 @@
             <button popovertarget="form" popovertargetaction="hide">X</button>
           </header>
           <div class="content">
-            <form action="https://api.web3forms.com/submit" method="POST">
+            <form
+              action="https://api.web3forms.com/submit"
+              method="POST"
+              class="formulier"
+            >
               <input
                 type="hidden"
                 name="access_key"
                 value="e5b7c08b-dcff-4563-ba06-f3ab0a76bc64"
               />
-              <input type="text" name="name" required />
-              <input type="email" name="email" required />
-              <textarea name="message" required></textarea>
-              <button type="submit">Submit</button>
+
+              <fieldset>
+                <label>
+                  Naam
+                  <input type="text" name="naam" required />
+                </label>
+
+                <label>
+                  email
+                  <input type="text" name="email" required />
+                </label>
+
+                <label>
+                  Berichtje
+                  <textarea name="bericht"></textarea>
+                </label>
+              </fieldset>
+
+              <fieldset>
+                <label>
+                  <input type="checkbox" required />
+                  Ik ga er mee akkoord dat je al mijn gegevens deelt met wie je
+                  ook maar wil voor welke prijs dan ook, voor altijd.
+                </label>
+
+                <label>
+                  <input type="checkbox" checked required />
+                  Ik heb datgene wat hierboven staat bij volle bewustzijn
+                  gelezen.
+                </label>
+              </fieldset>
+              <button>Submit</button>
             </form>
           </div>
         </div>

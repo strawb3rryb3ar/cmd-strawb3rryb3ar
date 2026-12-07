@@ -12,6 +12,12 @@
 /**************************
 * MARK: Custom properties
 **************************/
+html {
+  --bg-invalid: lightpink;
+  --bg-valid: yellow;
+  --highlight-valid: green;
+  --highlight-invalid: deeppink;
+}
 html:has([value="light"]:checked) {
   color-scheme: light;
 }
@@ -22,6 +28,83 @@ html:has([value="dark"]:checked) {
 
 html {
   color-scheme: light dark;
+}
+
+/**************************
+* MARK: Formulier popover
+**************************/
+
+.formulier form {
+  max-width: 30em;
+}
+
+.formulier label {
+  display: grid;
+}
+
+.formulier label:has(input[type="checkbox"]) {
+  display: flex;
+  align-items: baseline;
+}
+
+.formulier textarea {
+  field-sizing: content;
+  min-height: 10lh;
+  padding: 1em;
+  caret-color: var(--highlight-invalid);
+}
+
+.formulier input,
+textarea {
+  font: inherit;
+}
+
+.formulier fieldset {
+  border: none;
+  padding: 1em;
+}
+
+.formulier fieldset {
+  border: none;
+  padding: 1em;
+  background: var(--bg-invalid);
+  margin-block-end: 1em;
+}
+
+.formulier legend {
+  background: inherit;
+  width: 100%;
+  margin: 0 -1em;
+  padding: 0.5em 1em 0;
+  font-weight: bold;
+}
+
+.formulier input:focus,
+textarea:focus,
+button:focus {
+  outline: 0.2em solid var(--bg-invalid);
+  outline-offset: 0.2em;
+}
+
+.formulier input:hover,
+textarea:hover,
+button:hover {
+  outline: 0.1em var(--highlight-invalid);
+  outline-offset: 0.1em;
+}
+
+.formulier input:valid,
+textarea:valid {
+  border: 1px solid var(--highlight-valid);
+}
+
+.formulier input:valid:focus,
+textarea:valid:focus {
+  outline: 0.2em solid var(--highlight-valid);
+}
+
+.formulier fieldset:valid {
+  background: var(--bg-valid);
 }
 
 /**************************
