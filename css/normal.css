@@ -34,14 +34,41 @@ html {
   box-sizing: border-box;
 }
 
+/* navbar */
 nav {
   display: grid;
 }
 
-img {
-  max-width: 300px;
+/* images */
+.formiconimg {
+  max-width: 100px;
+  height: auto;
+  display: block;
+  margin: auto;
 }
 
+.personaimg {
+  max-width: 300px;
+  height: auto;
+  display: block;
+  margin: auto;
+}
+
+.blueflowerimg {
+  max-width: 300px;
+  height: auto;
+  display: block;
+  margin: auto;
+}
+
+.creepyflowerimg {
+  max-width: 300px;
+  height: auto;
+  display: block;
+  margin: auto;
+}
+
+/* background image */
 body {
   font-family: "FT88", system-ui;
   background-image: light-dark(
