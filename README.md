@@ -330,4 +330,5 @@ Tijdens het voortgang gesprek had ik nog de tip gekregen om van de kleuren die i
 <h3>Maandag 7 dec</h3>
 
 ------------
-
+<p><b>screen reader test:</b> Tijdens de screenreader testen spreekt mijn screenreader alleen op mijn website Nederlands terwijl mijn html lang op Engels staat geïnstalleerd (en al mijn teksten ook Engels zijn) dus dat klinkt wel bijzonder is is moeilijk te begrijpen T-T
+Vasillus snapte ook niet helemaal wat er aan de hand was.</p>
