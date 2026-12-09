@@ -14,8 +14,6 @@
 **************************/
 html {
   /* formulier styling */
-  --bg-invalid: lightpink;
-  --bg-valid: yellow;
   --highlight-valid: rgb(255, 238, 0);
   --highlight-invalid: deeppink;
 
@@ -355,8 +353,12 @@ main {
     }
 
     .content img {
-      max-width: 700px;
-      margin: auto;
+      display: block;
+      width: 100%;
+      height: auto;
+      max-height: 60vh;
+      object-fit: contain;
+      margin: 0 auto;
       display: block;
       flex: 1;
       margin-top: 3px;
