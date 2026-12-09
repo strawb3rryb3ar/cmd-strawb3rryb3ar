@@ -13,11 +13,33 @@
 * MARK: Custom properties
 **************************/
 html {
+  /* formulier styling */
   --bg-invalid: lightpink;
   --bg-valid: yellow;
   --highlight-valid: rgb(255, 238, 0);
   --highlight-invalid: deeppink;
+
+  /* styling popovers */
+  --bg-popover: #c0c0c0;
+  --shadow-popover:
+    inset -1px -1px #0a0a0a, inset 1px 1px #fff, inset -2px -2px #808080,
+    inset 2px 2px #dfdfdf;
+  --title-bar: linear-gradient(90deg, #000080, #1084d0);
+  /* styling buttons popover */
+  --shadow-button:
+    inset -1px -1px #0a0a0a, inset 1px 1px #fff, inset -2px -2px #808080,
+    inset 2px 2px #dfdfdf;
+  --shadow-button-valid:
+    inset -1px -1px #fff, inset 1px 1px #0a0a0a, inset -2px -2px #dfdfdf,
+    inset 2px 2px #808080;
+  /* content field */
+  --shadow-content:
+    inset -1px -1px #fff, inset 1px 1px #808080, inset -2px -2px #dfdfdf,
+    inset 2px 2px #0a0a0a;
 }
+
+/* light-dark */
+
 html:has([value="light"]:checked) {
   color-scheme: light;
 }
@@ -31,7 +53,7 @@ html {
 }
 
 /**************************
-* MARK: Formulier popover
+* MARK: Formulier styling
 **************************/
 
 .formulier form {
@@ -102,20 +124,20 @@ textarea:valid:focus {
   outline: 0.2em solid var(--highlight-valid);
 }
 
+/**************************
+* MARK: popover formulier
+**************************/
+
 [popover] {
   box-sizing: border-box;
   width: min(1000px, 95vw);
   height: min(700px, 90vh);
   padding: 3px;
   border: none;
-  background: #c0c0c0;
+  background: var(--bg-popover);
   overflow: hidden;
   font-size: 14px;
-  box-shadow:
-    inset -1px -1px #0a0a0a,
-    inset 1px 1px #fff,
-    inset -2px -2px #808080,
-    inset 2px 2px #dfdfdf;
+  box-shadow: var(--shadow-popover);
 
   .title-bar {
     flex-shrink: 0;
@@ -124,7 +146,7 @@ textarea:valid:focus {
     align-items: center;
     height: 22px;
     padding: 2px 3px;
-    background: linear-gradient(90deg, #000080, #1084d0);
+    background: var(--title-bar);
     color: #fff;
   }
 
@@ -153,19 +175,11 @@ textarea:valid:focus {
     background: #c0c0c0;
     border: none;
     cursor: pointer;
-    box-shadow:
-      inset -1px -1px #0a0a0a,
-      inset 1px 1px #fff,
-      inset -2px -2px #808080,
-      inset 2px 2px #dfdfdf;
+    box-shadow: var(--shadow-button);
   }
 
   button:active {
-    box-shadow:
-      inset -1px -1px #fff,
-      inset 1px 1px #0a0a0a,
-      inset -2px -2px #dfdfdf,
-      inset 2px 2px #808080;
+    box-shadow: var(--shadow-button-valid);
     padding: 2px 0 0 2px;
   }
 
@@ -296,14 +310,10 @@ main {
     height: min(700px, 90vh);
     padding: 3px;
     border: none;
-    background: #c0c0c0;
+    background: var(--bg-popover);
     overflow: hidden;
     font-size: 14px;
-    box-shadow:
-      inset -1px -1px #0a0a0a,
-      inset 1px 1px #fff,
-      inset -2px -2px #808080,
-      inset 2px 2px #dfdfdf;
+    box-shadow: var(--shadow-popover);
 
     .title-bar {
       flex-shrink: 0;
@@ -312,7 +322,7 @@ main {
       align-items: center;
       height: 22px;
       padding: 2px 3px;
-      background: linear-gradient(90deg, #000080, #1084d0);
+      background: var(--title-bar);
       color: #fff;
     }
 
@@ -336,19 +346,11 @@ main {
       background: #c0c0c0;
       border: none;
       cursor: pointer;
-      box-shadow:
-        inset -1px -1px #0a0a0a,
-        inset 1px 1px #fff,
-        inset -2px -2px #808080,
-        inset 2px 2px #dfdfdf;
+      box-shadow: var(--shadow-button);
     }
 
     button:active {
-      box-shadow:
-        inset -1px -1px #fff,
-        inset 1px 1px #0a0a0a,
-        inset -2px -2px #dfdfdf,
-        inset 2px 2px #808080;
+      box-shadow: var(--shadow-button-valid);
       padding: 2px 0 0 2px;
     }
 
@@ -361,11 +363,7 @@ main {
       padding: 16px;
       overflow-y: auto;
       background: #fff;
-      box-shadow:
-        inset -1px -1px #fff,
-        inset 1px 1px #808080,
-        inset -2px -2px #dfdfdf,
-        inset 2px 2px #0a0a0a;
+      box-shadow: var(--shadow-content);
     }
 
     @media (max-width: 600px) {
