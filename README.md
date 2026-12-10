@@ -6,6 +6,22 @@
 
 <p>Ik ben vandaag eerst begonnen met het updaten van mijn read me, sinds ik het al een aantal dagen vergeten was...
 Ik heb ook voorbeeld genomen aan de read me van Mats (die in de les als voorbeeld was gebruikt) omdat ik de details en summary elementen wel fijn en overzichtelijk vind.</p>
+<p>Verder ben ik verder gegaan met het proberen te positioneren van mijn bloemen wat na heel veel uren (soort van) gelukt is. Alleen nu zijn de bloemen niet meer responsive en niet meer in beeld te zien. Dit moet ik met media queries gaan oplossen, ik heb al verschillende pogingen gedaan maar niks lukte. Ik heb nu via position geprobeerd. Maar aangezien het niet goed lukt ga ik het maar met grid proberen. Omdat we daar al veel practica over hebben gehad met de hoop dat het dan wel gaat lukken.</p>
+
+
+------------
+<p><b>Wat moet ik doen:</b></p>
+<p>Ik ben heel erg bezig geweest met de practica en mijn achterstand wegwerken en andere dingen op mijn site oplossen dat ik mijn website nog niet heel screenreader friendly heb gemaakt (en helaas heb ik nog steeds een achterstand). Ik ben van plan om in het weekend ff hard door te werken zodat ik weer bij ben bij sprint 3.
+Ik heb vanuit mezelf al een best traag werk tempo.
+En het helpt ook niet dat ik erg eigenwijs ben en het beschamend vind om hulp te vragen dus ik ben vaak extreem lang met dingen bezig, en soms dus misschien wat langer dan nodig.</p>
+
+
+
+------------
+
+
+------------
+
 </details>
 
 <details>
@@ -36,6 +52,8 @@ Ik heb ook voorbeeld genomen aan de read me van Mats (die in de les als voorbeel
 
 <details>
 <summary><b>Dinsdag 8 dec</b></summary>
+ <p>Ik moet mijn dingen er nog inzetten mijn excuses
+ aanpassingen formulier, practicum etc etc</p>
 </details>
 
 <details>
@@ -45,6 +63,8 @@ Ik heb ook voorbeeld genomen aan de read me van Mats (die in de les als voorbeel
 <p><b>screen reader test:</b> Tijdens de screenreader testen spreekt mijn screenreader alleen op mijn website Nederlands terwijl mijn html lang op Engels staat geïnstalleerd (en al mijn teksten ook Engels zijn) dus dat klinkt wel bijzonder is is moeilijk te begrijpen T-T .
 Vasillus snapte ook niet helemaal wat er aan de hand was. edit: Toen ik later weer probeerde stond het document wel in het engels.
 Ik ben verder eigenlijk met mijn website niet veel problemen tegengekomen op mijn screenreader.</p>
+
+<p>fotos van dingen, checkout toevoegen</p>
 </details>
 
 
@@ -88,7 +108,7 @@ Tijdens het voortgang gesprek had ik nog de tip gekregen om van de kleuren die i
 ------------
 
 <p><b>Practicum:</b></p>
-
+<p>Ik moet mijn dingen er nog inzetten mijn excuses</p>
 
 ------------
 
@@ -170,7 +190,13 @@ Tijdens het voortgang gesprek had ik nog de tip gekregen om van de kleuren die i
  ------------
 <p><b>retrospect resulaten</b> Uit het retrospect kwam dat ik wel lekker op weg. En dat ik de focus moet gaan leggen op het responsive maken van mijn website met media queries en grids</p>
 <img width="390" height="110" alt="Screenshot 2026-12-07 103417" src="https://github.com/user-attachments/assets/f7d9e3de-2f95-4785-874c-097f86c75c99" />
-<b>zelfevaluatie </b>
+<p><b>zelfevaluatie </b></p>
+
+<img width="357" height="267" alt="IMG_2982" src="https://github.com/user-attachments/assets/19575a24-b4d4-4cce-8945-aac5a4edd465" />
+<img width="357" height="267" alt="IMG_2983" src="https://github.com/user-attachments/assets/c9d90dd1-0413-4fdf-acd7-79e639031d9b" />
+<img width="357" height="267" alt="IMG_2980" src="https://github.com/user-attachments/assets/ecb7e84d-4473-4895-974b-618451b825f4" />
+
+
 </details>
 
 
