@@ -111,6 +111,15 @@ Tijdens het voortgang gesprek had ik nog de tip gekregen om van de kleuren die i
 ------------
 <p>Vandaag moesten we in de les doormiddel van de screenreader te gebruiken een treinreis bij de ns boeken.</p>
 
+------------
+<b>Practicum:Responsive grid + Grid-areas</b>
+<p><b>Oefening 1:</b> Ik vind deze opdracht wel redelijk gaan tot stap 7, toen raakte ik de draad kwijt en heb ik veel moeten afkijken. Misschien komt het omdat ik de aanpassingen die ik deed ook niet op mijn scherm kon zien, hoe groot of klein ik het ook maakte dus ik kon niet goed zien waar en of het fout ging (code is goed want het is hetzelfde als in het codepen bestand, ook daar kon ik stap 7 en 8 niet zien) Ik merk ook dat ookal heb ik de practicum grid 101 gemaakt ik toch nog een beetje moeite heb met het begrijpen van grids dus misschien moet ik even goed gaan kijken naar de 'bronnen en tools'.</p>
+<img width="468" height="428" alt="Screenshot 2026-12-10 170940" src="https://github.com/user-attachments/assets/a1b588aa-53bc-49ce-85ca-f5ee45ebf158" />
+<p><b>Oefening 2:</b></p>
+
+------------
+
+
 </details>
 
 <details>
@@ -119,7 +128,9 @@ Tijdens het voortgang gesprek had ik nog de tip gekregen om van de kleuren die i
  ------------
 
  <p><b>Practicum formulieren:</b> Ik heb het practicum formulieren thuis gevolgd. Ik heb alle stappen gedaan die beschreven stonden alleen snapte ik niet helemaal wat ik allemaal aan het doen was. Ik denk ook dat ik zomaar wat fouten heb gemaakt in het volgen van de stappen alleen ik zou niet weten waar. Dit is de niet opgemaakte versie, ik zal hem zo mooier proberen te maken.</p> 
- <img width="947" height="857" alt="Screenshot 2026-12-01 234044" src="https://github.com/user-attachments/assets/1c8e4907-177c-4103-a365-88f8c01f02c9" />
+ <img width="473" height="428" alt="Screenshot 2026-12-01 234044" src="https://github.com/user-attachments/assets/1c8e4907-177c-4103-a365-88f8c01f02c9" />
+
+ ------------
 
 </details>
 
@@ -132,8 +143,10 @@ Tijdens het voortgang gesprek had ik nog de tip gekregen om van de kleuren die i
 <img width="500" height="250" alt="Screenshot 2026-11-30 143133" src="https://github.com/user-attachments/assets/5e0b33ee-5c89-4a49-8e0d-4bd762b0aaf3" />
 <img width="305" height="50" alt="Screenshot 2026-11-30 143149" src="https://github.com/user-attachments/assets/b9c0dada-9ea8-43e2-b613-30519e4f26a7" />
 
-<p></p>
+<p>
 <p>Ik had vandaag nog nagevraagd over het light/dark mode probleem maar Justus zij dat dat moeilijke javascript was (voor de system settings) en hij rade dat niet aan en zij dat ik het beter zo kon laten.</p>
+
+ ------------
 
 <p><b>Checkout</b></p>
 
@@ -146,6 +159,8 @@ Tijdens het voortgang gesprek had ik nog de tip gekregen om van de kleuren die i
 
 <b>Hoe ga jij met cookies om? Beschrijf jouw beweegredenen en of die zijn veranderd na het volgen van deze workshop.</b>
 <p>Voor de workshop klikte ik vaak op 'niet toestaan' of 'alleen essentiële cookies', na de workshop zou ik misschien naar de cookie instellingen gaan en handmatig die dingen installeren.</p>
+
+ ------------
 
 </details>
 
@@ -232,8 +247,17 @@ Tijdens het voortgang gesprek had ik nog de tip gekregen om van de kleuren die i
 <summary><b>Vrijdag 20 november</b></summary>
 
 ------------
-<p><b>Practicum CSS grids:</b></p>
+<b>Practicum CSS grids:</b>
+<p><b>Oefening 1:</b> Ik voeg later nog tekst toe...</p>
 
+
+<p><b>Oefening 2:</b> Ik voeg later nog tekst toe...</p>
+<img width="1542" height="662" alt="Screenshot 2026-12-02 081910" src="https://github.com/user-attachments/assets/341a7fa4-d682-4a30-8d66-03690f5bfab5" />
+
+<p><b>Oefening 3:</b> Ik voeg later nog tekst toe...</p>
+
+
+<p><b>Oefening 4:</b> Ik voeg later nog tekst toe...</p>
 
 ------------
 
