@@ -210,7 +210,7 @@ Tijdens het voortgang gesprek had ik nog de tip gekregen om van de kleuren die i
 
 
 <details>
-<summary><b></b>Vrijdag 20 november</b></summary>
+<summary><b>Vrijdag 20 november</b></summary>
 
 ------------
 <p><b>Practicum CSS grids:</b></p>
@@ -362,9 +362,9 @@ Ik wil uiteindelijk dat het onderwerp van mijn digital garden tekening is omdat 
 <b>CSS: fonts met kleur en effecten</b>
 
 <p><b>Oefening 1:</b> Bij deze opdracht moesten we doormiddel van CSS zorgen dat de tekst op die van het voorbeeld leek. Dit ging me vrij gemakkelijk af.</p>
-<img width="1917" height="1015" alt="Screenshot 2026-11-13 122022" src="https://github.com/user-attachments/assets/38fdfc88-8dc6-4f55-aa90-210cc598a791" />
+<img width="479" height="253" alt="Screenshot 2026-11-13 122022" src="https://github.com/user-attachments/assets/38fdfc88-8dc6-4f55-aa90-210cc598a791" />
 <p><b>Oefening 2:</b> Ook bij deze opdracht moesten we de voorbeelden met CSS namaken. Ik vond dit wel een stukje moeilijker dan de opdracht hiervoor, maar ik denk dat hij best goed is gelukt. Ik heb hiervan al een stuk meer mogelijkheden met CSS geleerd.</p>
-<img width="1821" height="950" alt="Screenshot 2026-11-24 161605" src="https://github.com/user-attachments/assets/007caf58-aa83-41b6-ae5b-f72ead9443bb" />
+<img width="455" height="237" alt="Screenshot 2026-11-24 161605" src="https://github.com/user-attachments/assets/007caf58-aa83-41b6-ae5b-f72ead9443bb" />
 
 </details>
 
@@ -373,27 +373,29 @@ Ik wil uiteindelijk dat het onderwerp van mijn digital garden tekening is omdat 
 
 ------------
 
-<b>Interactie</b>
+<b>Interactie:</b>
 <p>De opdracht was om een bruikbaar, online formulier van het Wok to Walk menu voor middelgrote schermen. IK heb hem in figma uitgewerkt omdat ik daar snel en gemakkelijk in kan werken. 
 Ik heb inspiratie genomen van bestelzuilen. </p>
-<img width="742" height="771" alt="Screenshot 2026-11-17 143008" src="https://github.com/user-attachments/assets/f17dfcb7-8234-42d4-8b22-4ab033374c3a" />
+<img width="371" height="385" alt="Screenshot 2026-11-17 143008" src="https://github.com/user-attachments/assets/f17dfcb7-8234-42d4-8b22-4ab033374c3a" />
 
 ------------
 
-<b>Schetsen</b>
+<b>Schetsen:</b>
 
 
 <img width="200" height="150" alt="lijntjes schets" src="https://github.com/user-attachments/assets/860822d5-9742-4124-a570-5cf09d67733f" />
 <img width="200" height="150" alt="IMG_2943" src="https://github.com/user-attachments/assets/73511fa4-3b4e-43bd-9862-96642904c271" />
 <img width="150" height="200" alt="IMG_2941" src="https://github.com/user-attachments/assets/f72ead32-be7e-441e-a85f-9da49fd74157" />
 
+------------
 </details>
 
 
 <details>
-<summary><b>Maandag 9 november | Checkout </b> </summary>
+<summary><b>Maandag 9 november</b> </summary>
 
 ------------
+<p><b>Checkout:</b></p>
 
 <b>Wat is een source hosting platform is
 en voor welke heb jij gekozen?</b>
@@ -408,5 +410,7 @@ pagina maken en hoe zorg je er voor
 dat die op het web gepubliceerd
 worden?</b>
 <p>Het word gepubliceerd door de aanpassingen die ik in de code heb gemaakt te committen.</p>
+
+------------
 
 </details>
