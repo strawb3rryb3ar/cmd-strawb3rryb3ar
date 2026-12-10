@@ -12,7 +12,26 @@ Ik heb ook voorbeeld genomen aan de read me van Mats (die in de les als voorbeel
 <summary><b>Woensdag 9 dec</b></summary>
 
 ------------
+<b>Website updates:</b>
+<p>Met het advies van afgelopen vrijdag in gedachten (custom properties maken) heb ik custom properties gemaakt van de styling van mijn popovers. Ik heb geleerd dat je ook meerdere dingen in 1 custom property kon doen (zoals bij de shadows). Ook heb ik de naam van de 'Art Gallery' verandert naar 'Art Showcase' want ik dacht dat heeft het zelfde idee maar net andere betekenis</p>
+
+<img width="246" height="128" alt="Screenshot 2026-12-10 144846" src="https://github.com/user-attachments/assets/03c47e6d-fabc-4bd7-9f4f-91b9502946a5" />
+<img width="263" height="164" alt="Screenshot 2026-12-09 102056" src="https://github.com/user-attachments/assets/45d5e679-dbaa-4b6f-a6aa-114e3eb4fdf5" />
+<p>Verder met wat hulp van student assistenten (en ai helaas) is het eindelijk geluk om mijn de foto in mijn popover mee te laten scalen. De eerste foto is de code die ik had met de hulp van de student assistenten had (na heel veel moeite). Eerst was ik er blij mee, maar het werkte uiteindelijk nog steeds niet helemaal zoals ik het wou dus heb ik ai nog om hulp gevraagd (Waar ik niet heel trots op ben omdat ik liever geen ai gebruik maar ik kwam er niet uit :( ) </p>
+<img width="313" height="293" alt="Screenshot 2026-12-10 150045" src="https://github.com/user-attachments/assets/bc019db3-83c3-496f-b09f-77528573cbba" />
+<img width="219" height="219" alt="Screenshot 2026-12-10 150426" src="https://github.com/user-attachments/assets/d3a49a6d-4be9-485e-a93b-10161e5a04f8" />
+<img width="301" height="345" alt="Screenshot 2026-12-10 145820" src="https://github.com/user-attachments/assets/7924da01-9229-43aa-9842-15cf76d80c23" />
+<p>Ook ben ik eindelijk begonnen met een grid maken van mijn site zodat ik de bloemen kan verplaatsen. Zoals op de foto te zien is het nog niet helemaal gelukt. Ook toen ik de bloemen probeerde te verplaatsen werkte de popover opeens niet meer...</p>
+<img width="174" height="243" alt="Screenshot 2026-12-10 145504" src="https://github.com/user-attachments/assets/78a838d9-5432-4713-aeeb-dc1f70a1ea40" />
+
+ ------------
  
+<p><b>Checkout:</b></p>
+
+<b>Bedenkt wat je nog gaat doen voor vrijdag</b>
+<p>Voor vrijdag wil ik graag mijn grid fixen, mijn toegankelijkheid problemen oplossen waar nodig. en mijn read me verder updaten aangezien ik best achterloop daarmee.</p>
+
+  ------------
 </details>
 
 <details>
@@ -168,8 +187,8 @@ Tijdens het voortgang gesprek had ik nog de tip gekregen om van de kleuren die i
  ------------
 
  <p><b>Dark mode digital garden:</b> Door uitleg is het me nu gelukt om het als achtergrond in te stellen. Ook heb ik de light en dark mode voor mijn sprites toegevoegd doormiddel van het picture element. </p>
-<img width="1917" height="927" alt="Screenshot 2026-11-25 120202" src="https://github.com/user-attachments/assets/518017d3-b15a-484d-acb1-457e26f87a07" />
-<img width="1917" height="911" alt="Screenshot 2026-11-25 120145" src="https://github.com/user-attachments/assets/dff75c93-e56b-436f-9ab4-69ab53561ed7" >
+<img width="479" height="231" alt="Screenshot 2026-11-25 120202" src="https://github.com/user-attachments/assets/518017d3-b15a-484d-acb1-457e26f87a07" />
+<img width="479" height="227" alt="Screenshot 2026-11-25 120145" src="https://github.com/user-attachments/assets/dff75c93-e56b-436f-9ab4-69ab53561ed7" >
 
 </details>
 
@@ -240,7 +259,7 @@ Tijdens het voortgang gesprek had ik nog de tip gekregen om van de kleuren die i
 <b> Practicum mooie kleuren en gradients (deel 2) </b>
 <p>Vandaag ben ik verder gegaan met de opdrachten uit de practicum</p>
 <p><b>Oefening 1:</b> Ik vond de latere sommetjes van deze opdracht best moeilijk, maar door af en toe naar de uitwerkingen te kijken heeft me veel geholpen. </p>
-<img width="1492" height="748" alt="Screenshot 2026-11-20 112827" src="https://github.com/user-attachments/assets/b7b03c30-ea8f-4a6f-8c2b-c35b83202cca" />
+<img width="746" height="374" alt="Screenshot 2026-11-20 112827" src="https://github.com/user-attachments/assets/b7b03c30-ea8f-4a6f-8c2b-c35b83202cca" />
 <p><b>Oefening 2:</b></p>
 
 ------------
@@ -271,19 +290,19 @@ Tijdens het voortgang gesprek had ik nog de tip gekregen om van de kleuren die i
 <b>Visual Research</b>
 <p>In de les hebben we ons beziggehouden met Visual Research, hierdoor heb ik een duidelijker beeld gekregen over hoe ik wil dat mijn site er uit gaat zien.
 Het is mij niet gelukt om de crazy 8 te maken, ging niet zo goed ben een beetje perfectionistisch en daarom sloeg ik helemaal dicht. Ik heb toen met Charley besproken dat ik een pixel font ga houden met pastel kleuren.</p>
-<img width="772" height="1072" alt="Screenshot 2026-11-19 212422" src="https://github.com/user-attachments/assets/7b3a116c-ef4f-46a7-9f98-40eec52aab77" />
-<img width="867" height="721" alt="Screenshot 2026-11-19 214142" src="https://github.com/user-attachments/assets/fb991996-5323-4c78-9670-8b4cc1b70ec1" />
+<img width="386" height="536" alt="Screenshot 2026-11-19 212422" src="https://github.com/user-attachments/assets/7b3a116c-ef4f-46a7-9f98-40eec52aab77" />
+<img width="433" height="360" alt="Screenshot 2026-11-19 214142" src="https://github.com/user-attachments/assets/fb991996-5323-4c78-9670-8b4cc1b70ec1" />
 
 ------------
 
 <b> Practicum mooie kleuren en gradients (deel 1) </b>
 <p>Ik heb me vandaag beziggehouden met de mee type documenten van het practicum </p>
 <p><b>CSS kleuren:</b> Van deze opdracht heb ik veel geleerd over de verschillende manieren waarop je kleur kan toevoegen in CSS</p>
-<img width="2172" height="1085" alt="Screenshot 2026-11-19 203743" src="https://github.com/user-attachments/assets/0fdbad00-cd37-47dd-a3a4-6d8f08fe5ae4" />
+<img width="543" height="271" alt="Screenshot 2026-11-19 203743" src="https://github.com/user-attachments/assets/0fdbad00-cd37-47dd-a3a4-6d8f08fe5ae4" />
 <p><b>CSS gradients:</b> Heb hiervan wel meer geleerd over gradients, maar ik vind het toch nog wel een beetje moeilijk </p>
-<img width="2150" height="978" alt="Screenshot 2026-11-19 232136" src="https://github.com/user-attachments/assets/6f076a12-8a09-40a7-94d2-ee75cba8ed6a" />
+<img width="537" height="244" alt="Screenshot 2026-11-19 232136" src="https://github.com/user-attachments/assets/6f076a12-8a09-40a7-94d2-ee75cba8ed6a" />
 <p><b>CSS mooie gradients:</b></p>
-<img width="937" height="858" alt="Screenshot 2026-11-20 064602" src="https://github.com/user-attachments/assets/ba05e677-9a47-4fc7-88a4-3f16f4923d05" />
+<img width="468" height="429" alt="Screenshot 2026-11-20 064602" src="https://github.com/user-attachments/assets/ba05e677-9a47-4fc7-88a4-3f16f4923d05" />
 
 ------------
 
@@ -310,11 +329,11 @@ Het is mij niet gelukt om de crazy 8 te maken, ging niet zo goed ben een beetje 
 
 <b>Practicum: Light and Dark theme</b>
 <p><b>Oefening 1:</b>Ik heb heel veel aan deze opdrachten gehad, ik snap nu hoe 'custom proporties' werken en hoe 'Light-dark()' werkt. </p>
-<img width="932" height="851" alt="Screenshot 2026-11-17 232752" src="https://github.com/user-attachments/assets/da167903-f414-4a06-bbea-e790c8094259" />
-<img width="938" height="867" alt="Screenshot 2026-11-17 232717" src="https://github.com/user-attachments/assets/36c160dd-7f1b-44fb-99e1-90db017258c4" />
+<img width="466" height="425" alt="Screenshot 2026-11-17 232752" src="https://github.com/user-attachments/assets/da167903-f414-4a06-bbea-e790c8094259" />
+<img width="469" height="433" alt="Screenshot 2026-11-17 232717" src="https://github.com/user-attachments/assets/36c160dd-7f1b-44fb-99e1-90db017258c4" />
 <p><b>Oefening 2:</b> Voor opdracht 2 geld eigenlijk hetzelfde als wat ik opdracht 1 had gezegd.</p>
-<img width="1911" height="788" alt="Screenshot 2026-11-19 155021" src="https://github.com/user-attachments/assets/c6e13d04-5915-416e-b12d-b946572c7f25" />
-<img width="1917" height="795" alt="Screenshot 2026-11-19 155136" src="https://github.com/user-attachments/assets/4341053e-2ed6-434d-9d13-465bedba11e8" />
+<img width="477" height="197" alt="Screenshot 2026-11-19 155021" src="https://github.com/user-attachments/assets/c6e13d04-5915-416e-b12d-b946572c7f25" />
+<img width="479" height="198" alt="Screenshot 2026-11-19 155136" src="https://github.com/user-attachments/assets/4341053e-2ed6-434d-9d13-465bedba11e8" />
 
 
 ------------
@@ -323,8 +342,8 @@ Het is mij niet gelukt om de crazy 8 te maken, ging niet zo goed ben een beetje 
 <p>Ik wist niet precies hoe ik de [presentatie moest formatteren maar ik heb wel 50 foto's
  uitgekozen gebaseerd op mijn intresses. De eerste bestaat uit mijn interesse en de tweede uit mijn hobby, tekenen.
 Ik wil uiteindelijk dat het onderwerp van mijn digital garden tekening is omdat daar mijn passie ligt.</p>
-<img width="1863" height="981" alt="Screenshot 2026-11-19 210148" src="https://github.com/user-attachments/assets/f8753483-cc18-4c56-9700-0d9648a32de4" />
-<img width="957" height="742" alt="Screenshot 2026-11-19 211604" src="https://github.com/user-attachments/assets/d49efc8f-338e-4b63-ba51-aef0dcc4c136" />
+<img width="465" height="245" alt="Screenshot 2026-11-19 210148" src="https://github.com/user-attachments/assets/f8753483-cc18-4c56-9700-0d9648a32de4" />
+<img width="478" height="371" alt="Screenshot 2026-11-19 211604" src="https://github.com/user-attachments/assets/d49efc8f-338e-4b63-ba51-aef0dcc4c136" />
 </details>
 
 
@@ -334,7 +353,9 @@ Ik wil uiteindelijk dat het onderwerp van mijn digital garden tekening is omdat 
 ------------
 
 <p><b>Website analyse:</b> Bij deze opdracht moesten we kijken naar andere digital garden en invullen hoe webby waren. Hier heb ik een beter idee van gekregen wat ik wel met mijn digital garden wil doen en wat ik er niet mee wil doen. </p>
-<img width="1846" height="1179" alt="IMG_2946" src="https://github.com/user-attachments/assets/8bc28ef7-987a-4248-bfd0-515546b9035a" />
+<img width="461" height="294" alt="IMG_2946" src="https://github.com/user-attachments/assets/8bc28ef7-987a-4248-bfd0-515546b9035a" />
+
+------------
 
 <p><b>Checkout:</b></p>
 <b>Leg uit wat een digital garden is en waarom dat anders is dan een reguliere website.</b>
@@ -343,6 +364,8 @@ Ik wil uiteindelijk dat het onderwerp van mijn digital garden tekening is omdat 
 <p>"Webby" houd in hoe een site er uit ziet en of het geschikt is voor het web. De websites die mij het meest inspireren zijn websites met veel interactieve elementen.</p>
 <b>Vertel waar jij mee aan de slag wilt gaan bij het maken van jouw eigen digital garden (let op: dit zijn jouw eerste ideeën, dit kan en mag veranderen in de loop van het programma.</b>
 <p> Voor mijn digital garden wil ik iets met mijn tekeningen doen of met mijn interesses.</p>
+
+------------
 
 </details>
 
