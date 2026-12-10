@@ -1,100 +1,270 @@
-<h3>Maandag 9 november | Checkout </h3>
+
+<details>
+<summary><b>Donderdag 10 dec</b></summary>
 
 ------------
 
-<b>Wat is een source hosting platform is
-en voor welke heb jij gekozen?</b>
-<p> Een source hosting platform is een digitale plek om code op te slaan. Ik heb zelf voor Github gekozen omdat dat werd aangeraden in de les </p>
-<b>Welke domeinnaam heb jij gekozen en
-hoe heb je die gekoppeld aan jouw
-pagina?</b>
-<p> Ik heb voor de domeinnaam "strawb3rryb3ar" gekoppeld aan mijn pagina omdat de naam is die ik online gebruik.
-Ik heb het gekoppeld door DNS adressen aan te passsen. </p>
-<b>Hoe kan je aanpassingen aan jouw
-pagina maken en hoe zorg je er voor
-dat die op het web gepubliceerd
-worden?</b>
-<p>Het word gepubliceerd door de aanpassingen die ik in de code heb gemaakt te committen.</p>
+<p>Ik ben vandaag eerst begonnen met het updaten van mijn read me, sinds ik het al een aantal dagen vergeten was...
+Ik heb ook voorbeeld genomen aan de read me van Mats (die in de les als voorbeeld was gebruikt) omdat ik de details en summary elementen wel fijn en overzichtelijk vind.</p>
+</details>
 
-<h3>Woensdag 11 november </h3>
+<details>
+<summary><b>Woensdag 9 dec</b></summary>
+
+------------
+ 
+</details>
+
+<details>
+<summary><b>Dinsdag 8 dec</b></summary>
+</details>
+
+<details>
+<summary><b>Maandag 7 dec</b></summary>
+
+------------
+<p><b>screen reader test:</b> Tijdens de screenreader testen spreekt mijn screenreader alleen op mijn website Nederlands terwijl mijn html lang op Engels staat geïnstalleerd (en al mijn teksten ook Engels zijn) dus dat klinkt wel bijzonder is is moeilijk te begrijpen T-T .
+Vasillus snapte ook niet helemaal wat er aan de hand was. edit: Toen ik later weer probeerde stond het document wel in het engels.
+Ik ben verder eigenlijk met mijn website niet veel problemen tegengekomen op mijn screenreader.</p>
+</details>
+
+
+<details>
+<summary><b>Vrijdag 4 dec</b></summary>
 
 ------------
 
-<b>Interactie</b>
-<p>De opdracht was om een bruikbaar, online formulier van het Wok to Walk menu voor middelgrote schermen. IK heb hem in figma uitgewerkt omdat ik daar snel en gemakkelijk in kan werken. 
-Ik heb inspiratie genomen van bestelzuilen. </p>
-<img width="742" height="771" alt="Screenshot 2026-11-17 143008" src="https://github.com/user-attachments/assets/f17dfcb7-8234-42d4-8b22-4ab033374c3a" />
+<p><b>W3C validatie:</b>Ik heb mijn code in de W3C validator gegooid, daaruit heb ik veel info meldingen gekregen ern 3 error meldingen. De meldingen zijn vooral dat ik ben vergeten om een alt tekst bij sommige fotos en dat ik een starter tag heb zonder closing tag. Deze errors zijn vrij makkelijk op te lossen. De info tags zijn dat ik veel onnodige slashes heb gebruikt.</p>
+<img width="862" height="190" alt="Screenshot 2026-12-04 094416" src="https://github.com/user-attachments/assets/1f1bc1a7-99a5-43a7-af49-0e17010ada42" />
+<img width="855" height="323" alt="Screenshot 2026-12-04 094359" src="https://github.com/user-attachments/assets/5dfa1be4-39d3-461e-b5e4-2374af477a03" />
+<p>Ik heb de alt teksten toegevoegd en ik heb de dubbele footer weg gehaald, toen ik op nieuw keek zag ik dat alle errors zijn opgelost.</p>
 
 ------------
 
-<b>Schetsen</b>
-
-
-<img width="200" height="150" alt="lijntjes schets" src="https://github.com/user-attachments/assets/860822d5-9742-4124-a570-5cf09d67733f" />
-<img width="200" height="150" alt="IMG_2943" src="https://github.com/user-attachments/assets/73511fa4-3b4e-43bd-9862-96642904c271" />
-<img width="150" height="200" alt="IMG_2941" src="https://github.com/user-attachments/assets/f72ead32-be7e-441e-a85f-9da49fd74157" />
-
-
-
-<h3>Vrijdag 13 november </h3>
-
+<p><b>Voortgang gesprek: </b>
+Tijdens het voortgang gesprek had ik nog de tip gekregen om van de kleuren die ik gebruik custom properties te maken. En om de naam van "Art Gallery" aan te passen aangezien het nu meer het idee geeft dat er meerdere illustraties op staan. En als tip kreeg ik nog dat ik i.p.v. alleen maar fotos ook tekst kan toevoegen. </p>
 
 ------------
 
-<b>Practische CSS</b>
-<p>Met deze opdracht leerde we hoe was een lelijke website een iets mooiere website kunnen maken. Ik vond deze opdracht fijn om te doen omdat ik veel code van vorige jaar al weer een beetje was vergeten dus dit was een fijn stukje herhaling.</p>
-<img width="400" height="200" alt="Screenshot 2026-11-19 152646" src="https://github.com/user-attachments/assets/760a18b0-c7fd-4f42-a74d-45ef28e8522d" />
+<p><b>Practicum:</b></p>
 
 ------------
-
-<b>CSS: fonts met kleur en effecten</b>
-
-<p><b>Oefening 1:</b> Bij deze opdracht moesten we doormiddel van CSS zorgen dat de tekst op die van het voorbeeld leek. Dit ging me vrij gemakkelijk af.</p>
-<img width="1917" height="1015" alt="Screenshot 2026-11-13 122022" src="https://github.com/user-attachments/assets/38fdfc88-8dc6-4f55-aa90-210cc598a791" />
-<p><b>Oefening 2:</b> Ook bij deze opdracht moesten we de voorbeelden met CSS namaken. Ik vond dit wel een stukje moeilijker dan de opdracht hiervoor, maar ik denk dat hij best goed is gelukt. Ik heb hiervan al een stuk meer mogelijkheden met CSS geleerd.</p>
-<img width="1821" height="950" alt="Screenshot 2026-11-24 161605" src="https://github.com/user-attachments/assets/007caf58-aa83-41b6-ae5b-f72ead9443bb" />
-
-
-
-<h3>Maandag 16 november</h3>
-
-------------
-
-<p><b>Website analyse:</b> Bij deze opdracht moesten we kijken naar andere digital garden en invullen hoe webby waren. Hier heb ik een beter idee van gekregen wat ik wel met mijn digital garden wil doen en wat ik er niet mee wil doen. </p>
-<img width="1846" height="1179" alt="IMG_2946" src="https://github.com/user-attachments/assets/8bc28ef7-987a-4248-bfd0-515546b9035a" />
 
 <p><b>Checkout:</b></p>
-<b>Leg uit wat een digital garden is en waarom dat anders is dan een reguliere website.</b>
-<p> Een Digital garden is een persoonlijke online plek, net zoals een echte tuin is je digitale garden altijd aan het groeien, hij is nooit af. Ook in tegenstelling tot normale websites staat niks op chronologische volgorde. </p>
-<b>Leg uit wat een website 'webby' maakt en welke websites jou het meeste inspireren.</b>
-<p>"Webby" houd in hoe een site er uit ziet en of het geschikt is voor het web. De websites die mij het meest inspireren zijn websites met veel interactieve elementen.</p>
-<b>Vertel waar jij mee aan de slag wilt gaan bij het maken van jouw eigen digital garden (let op: dit zijn jouw eerste ideeën, dit kan en mag veranderen in de loop van het programma.</b>
-<p> Voor mijn digital garden wil ik iets met mijn tekeningen doen of met mijn interesses.</p>
 
-
-<h3>Dinsdag 17 november</h3>
+<b>Wat is HTML validatie, waarom is het belangrijk en hoe heb je dat vandaag uitgevoerd?</b>
+<p>HTML validatie is het controleren van je HTML-code op fouten tegen officiële web standaarden. Ik heb het uitgevoerd door mijn code in de W3C validator te stoppen</p>
+<b> Welke dingen vielen je op? </b>
+<p>Het viel mijn op dat de meeste van mijn errors eigenlijk op hetzelfde sloegen, ik was mijn alt tekst vergeten. Voor de rest waren het vooral info meldingen</p>
+<b>Welke feedback heb je ontvangen tijdens het gesprek met je docenten?</b>
+<p>Staat hierboven al vermeld bij 'voortgang gesprek'</p>
 
 ------------
 
-<b>Practicum: Light and Dark theme</b>
-<p><b>Oefening 1:</b>Ik heb heel veel aan deze opdrachten gehad, ik snap nu hoe 'custom proporties' werken en hoe 'Light-dark()' werkt. </p>
-<img width="932" height="851" alt="Screenshot 2026-11-17 232752" src="https://github.com/user-attachments/assets/da167903-f414-4a06-bbea-e790c8094259" />
-<img width="938" height="867" alt="Screenshot 2026-11-17 232717" src="https://github.com/user-attachments/assets/36c160dd-7f1b-44fb-99e1-90db017258c4" />
-<p><b>Oefening 2:</b> Voor opdracht 2 geld eigenlijk hetzelfde als wat ik opdracht 1 had gezegd.</p>
-<img width="1911" height="788" alt="Screenshot 2026-11-19 155021" src="https://github.com/user-attachments/assets/c6e13d04-5915-416e-b12d-b946572c7f25" />
-<img width="1917" height="795" alt="Screenshot 2026-11-19 155136" src="https://github.com/user-attachments/assets/4341053e-2ed6-434d-9d13-465bedba11e8" />
+</details>
+
+<details>
+<summary><b>Donderdag 3 dec</b></summary>
+
+------------
+
+<p><b>Practicum:</b></p>
 
 
 ------------
 
-<b>Presentatie voorbereidden</b>
-<p>Ik wist niet precies hoe ik de [presentatie moest formatteren maar ik heb wel 50 foto's
- uitgekozen gebaseerd op mijn intresses. De eerste bestaat uit mijn interesse en de tweede uit mijn hobby, tekenen.
-Ik wil uiteindelijk dat het onderwerp van mijn digital garden tekening is omdat daar mijn passie ligt.</p>
-<img width="1863" height="981" alt="Screenshot 2026-11-19 210148" src="https://github.com/user-attachments/assets/f8753483-cc18-4c56-9700-0d9648a32de4" />
-<img width="957" height="742" alt="Screenshot 2026-11-19 211604" src="https://github.com/user-attachments/assets/d49efc8f-338e-4b63-ba51-aef0dcc4c136" />
+<p><b>Garden updates:</b> Mijn doel vandaag was mijn popovers netter maken aangezien ze niet heel mooi waren. In mijn inspiratie bord heb ik veel oude oude windows elementen. Ik wou graag dat mijn popovers er zo uit gaan zien. Ik probeerde eerst met mijn eigen skills het aan te passen wat niet zo fantastisch ging. Eerste foto is hoe ik begon, 2e is met wat ik zelf probeerde.</p>
+<img width="451" height="212" alt="Screenshot 2026-12-03 213620" src="https://github.com/user-attachments/assets/70ac638a-d140-4ae2-a141-d5649324743a" />
+<img width="371" height="401" alt="Screenshot 2026-12-03 211832" src="https://github.com/user-attachments/assets/e92a1a68-0d31-46a4-8768-016e1400817c" />
+<p>Nadat ik merkte dat dit niet bepaald fantastisch ging bedacht ik me sinds het Windows is dat er ongetwijfeld wel tutorials online staan, ik had gegoogeld op "Windows 98 css" en natuurlijk stonden er heel veel guides voor. En dus heb ik zo de styling van de Windows 98 toegepast op mijn popover element wat er al gelijk een stuk beter uitzag dan mijn element. Ook heb ik gezorgd dat hij door media query responsive is. Hoewel windows 98 en windows xp wel grote inspiraties zijn ben ik wel van plan later de kleuren te veranderen naar iets wat meer bij mijn site past, maar ik ben wel van plan om de stijl te houden. </p>
+<img width="558" height="389" alt="Screenshot 2026-12-03 222549" src="https://github.com/user-attachments/assets/48459950-0336-495c-abce-451c9dfdc66e" />
+<img width="393" height="351" alt="Screenshot 2026-12-03 225554" src="https://github.com/user-attachments/assets/f9da1c9f-a0fb-4fd8-a659-f06d24b00cb9" />
+<p> Met de media query heb ik alleen nog een klein probleempje dat de foto niet zich niet aan het formaat aanpast, maar dit is iets waar ik later na ga kijken.</p>
+ <img width="296" height="352" alt="Screenshot 2026-12-03 235752" src="https://github.com/user-attachments/assets/672d1f4c-8286-4e9e-afa0-e1e7bbbb46ff" />
+<p>Ook heb ik een nieuwe schets gemaakt voor wat knoppen die ik aan de zijkant van mijn website wat dan ook pop over elementen worden.</p>
+ <img width="200" height="150" alt="IMG_3083" src="https://github.com/user-attachments/assets/9ecc938a-11d5-4127-a23a-16939d23673a" />
+</details>
 
-<h3>Woensdag 18 november</h3>
+
+<details>
+<summary><b>Woensdag 2 dec</b></summary>
+
+------------
+<p>Vandaag moesten we in de les doormiddel van de screenreader te gebruiken een treinreis bij de ns boeken.</p>
+
+</details>
+
+<details>
+ <summary><b>Dinsdag 1 dec</b></summary>
+
+ ------------
+
+ <p><b>Practicum formulieren:</b> Ik heb het practicum formulieren thuis gevolgd. Ik heb alle stappen gedaan die beschreven stonden alleen snapte ik niet helemaal wat ik allemaal aan het doen was. Ik denk ook dat ik zomaar wat fouten heb gemaakt in het volgen van de stappen alleen ik zou niet weten waar. Dit is de niet opgemaakte versie, ik zal hem zo mooier proberen te maken.</p> 
+ <img width="947" height="857" alt="Screenshot 2026-12-01 234044" src="https://github.com/user-attachments/assets/1c8e4907-177c-4103-a365-88f8c01f02c9" />
+
+</details>
+
+<details>
+ <summary><b>Maandag 30 nov</b></summary>
+<p><b></b>In de les hebben we een analyse gedaan naar cookie cookie concent</p>
+<img width="500" height="375" alt="cookieanalyse" src="https://github.com/user-attachments/assets/f2f73f53-cbe3-4bb8-b6b0-9c1f066b6e1e" />
+<p>In de les hebben we een analyse gedaan naar cookie cookie concent</p>
+<p>Verder moesten we een formulier van Web3forums toevoegen aan onze website/.</p>
+<img width="500" height="250" alt="Screenshot 2026-11-30 143133" src="https://github.com/user-attachments/assets/5e0b33ee-5c89-4a49-8e0d-4bd762b0aaf3" />
+<img width="305" height="50" alt="Screenshot 2026-11-30 143149" src="https://github.com/user-attachments/assets/b9c0dada-9ea8-43e2-b613-30519e4f26a7" />
+
+<p></p>
+<p>Ik had vandaag nog nagevraagd over het light/dark mode probleem maar Justus zij dat dat moeilijke javascript was (voor de system settings) en hij rade dat niet aan en zij dat ik het beter zo kon laten.</p>
+
+<p><b>Checkout</b></p>
+
+<b>Wat zijn HTML landmark role elements?</b>
+<p>HTML landmarks zijn semantische HTML-elementen die worden gebruikt om inhoud op een webpagina te categoriseren voor meer toegankelijkheid .</p>
+
+
+<b>Wat zijn heading elementen en hoe horen deze 'genest' te worden?</b>
+<p>Heading elementen zijn titel elementen die zorgen voor de hiërarchie op de pagina. Het nesten van de elementen houd in dat ze op een logische volgorde gebruikt worden.</p>
+
+<b>Hoe ga jij met cookies om? Beschrijf jouw beweegredenen en of die zijn veranderd na het volgen van deze workshop.</b>
+<p>Voor de workshop klikte ik vaak op 'niet toestaan' of 'alleen essentiële cookies', na de workshop zou ik misschien naar de cookie instellingen gaan en handmatig die dingen installeren.</p>
+
+</details>
+
+<details>
+<summary><b>Vrijdag 27 november</b></summary>
+
+ ------------
+<p><b>retrospect resulaten</b> Uit het retrospect kwam dat ik wel lekker op weg. En dat ik de focus moet gaan leggen op het responsive maken van mijn website met media queries en grids</p>
+<img width="390" height="110" alt="Screenshot 2026-12-07 103417" src="https://github.com/user-attachments/assets/f7d9e3de-2f95-4785-874c-097f86c75c99" />
+<b>zelfevaluatie </b>
+</details>
+
+
+
+<details>
+<summary><b>Donderdag 26 november</b></summary>
+
+ ------------
+
+ <p><b></b>Ik heb me vandaag eerst bezig gehouden met ervoor zorgen dat mijn plaatjes buttons worden</p>
+ <img width="302" height="218" alt="Screenshot 2026-11-26 141121" src="https://github.com/user-attachments/assets/c328ed21-a430-4275-b7ba-09480ab8fe4d" />
+<img width="217" height="228" alt="Screenshot 2026-11-26 141137" src="https://github.com/user-attachments/assets/58e8ea76-a2f1-4bf2-9646-9df00b70c6cc" />
+<p>Verder wou ik een pop-up maken als je op de knoppen klikt. Na onderzoek doen erna kwam ik er achter dat wat ik bedoelde een pop-over heet, naja zo leer je elke keer weer wat. Ik heb de voorbeelden van W3schools toegevoegd aan mijn code. Ik heb nog wel wat moeite met het aanpassen van de layout van de popover dus die is nog niet heel mooi.</p>
+<img width="355" height="225" alt="Screenshot 2026-11-26 164317" src="https://github.com/user-attachments/assets/4eaef25e-fb7b-4c9f-bf37-98abb6b1fc63" />
+<img width="302" height="221" alt="Screenshot 2026-11-26 212843" src="https://github.com/user-attachments/assets/bc840fde-be4b-4bdd-8daa-8df605e2f99d" />
+<img width="337" height="201" alt="Screenshot 2026-11-26 212825" src="https://github.com/user-attachments/assets/cd7aefbe-913d-4d76-850b-cf5659a662af" />
+<p>Ik heb geprobeerd een menu te maken waar ik via mijn site de light en dark mode kan aanpassen ipv dat ik helemaal naar instellingen moet elke keer. Ik heb de html en css van de practicum opdrachten gepakt, alleen werkt het niet helemaal. Als ik op de knoppen klik verranderd alleen de achtergrond en niet mijn andere afbeeldingen. Om de afbeeldingen te verranderen moet ik wel naar mijn instellingen gaan. Dit ga ik nog oplossen maar ik weet momenteel nog even niet hoe. Mijn vermoede is dat het komt omdat de achtergrond wel via css is gedaan terwijl de afbeeldingen in html zijn gedaan met het picture element</p>
+<img width="231" height="441" alt="Screenshot 2026-11-27 070856" src="https://github.com/user-attachments/assets/1d037c1b-4cc1-45d7-90a4-ddced6c29959" />
+<img width="302" height="221" alt="Screenshot 2026-11-26 212843" src="https://github.com/user-attachments/assets/fb893919-40b6-4a42-8efa-6226897be30a" />
+<img width="465" height="132" alt="Screenshot 2026-11-27 070940" src="https://github.com/user-attachments/assets/7019285e-5a79-4fcf-b102-78528b84be69" />
+<p> Mijn site is helaas nog niet responsive, dus hij werkt niet goed als je op de telefoon zit. Dit moet ik nog aanpassen maar ik kom er niet helemaal uit hoe</p>
+
+</details>
+
+
+<details>
+<summary><b>Woensdag 25 november</b></summary>
+
+ ------------
+
+ <p><b>Dark mode digital garden:</b> Door uitleg is het me nu gelukt om het als achtergrond in te stellen. Ook heb ik de light en dark mode voor mijn sprites toegevoegd doormiddel van het picture element. </p>
+<img width="1917" height="927" alt="Screenshot 2026-11-25 120202" src="https://github.com/user-attachments/assets/518017d3-b15a-484d-acb1-457e26f87a07" />
+<img width="1917" height="911" alt="Screenshot 2026-11-25 120145" src="https://github.com/user-attachments/assets/dff75c93-e56b-436f-9ab4-69ab53561ed7" >
+
+</details>
+
+
+<details>
+<summary><b>Dinsdag 24 november</b></summary>
+
+------------
+<p><b>website maken:</b>Ik heb geprobeerd light en dark mode toe te voegen aan mijn website bij de afbeeldingen die ik heb gemaakt. Dit heb ik gedaan door de stappen van oefening 3 van het practicum light en dark toe te passen. Het was me alleen niet gelukt om het gras als achtergrond instellen.
+ </p>
+ <img width="158" height="68" alt="Screenshot 2026-11-25 003444" src="https://github.com/user-attachments/assets/cc35c000-4694-47d5-97d2-b6155a1f7205" />
+ <img width="149" height="50" alt="Screenshot 2026-11-25 001215" src="https://github.com/user-attachments/assets/c39d5944-2071-4379-b2a5-64043e04caf8" />
+
+ ------------
+<p><b>Sprites tekenen:</b> Verder heb ik een dark-mode versie gemaakt van al mijn sprites. Ik ben alleen nog niet helemaal blij met de kleuren keuzes dus van sommige dingen ga ik later de dark mode nog aanpassen, maar dat heeft nog geen haast.</p>
+<img width="200" height="198" alt="Screenshot 2026-11-27 075551" src="https://github.com/user-attachments/assets/ee824e08-a1d6-43f0-a476-9a6617752b70" />
+<img width="207" height="210" alt="Screenshot 2026-11-27 075624" src="https://github.com/user-attachments/assets/af21bafb-36be-4e2d-87c0-79968f31e1a6" />
+<img width="233" height="235" alt="Screenshot 2026-11-27 075607" src="https://github.com/user-attachments/assets/b0009b00-f489-466b-9a1d-ca369eafa5f3" />
+
+</details>
+
+
+<details>
+<summary><b>Maandag 23 november</b></summary>
+
+------------
+
+<p><b>Bi-weekly geek 1:</b> De bi-weekly geek bladen die we tijdens de les hebben ingevuld.</p>
+<img width="200" height="150" alt="IMG_2931" src="https://github.com/user-attachments/assets/0d3679d6-044b-46c8-b2cf-73c51b4fc7a0" />
+<img width="200" height="150" alt="IMG_2932" src="https://github.com/user-attachments/assets/0b6d551f-56b5-441c-a84c-c66846bab2c7" />
+
+------------
+
+<p><b>Checkout:</b></p>
+<b> Leg uit wanneer een website 'lelijk' wordt en geef voorbeelden wat je kan doen om deze 'lelijke' onderdelen te fixen?</b>
+
+ </details>
+
+
+<details>
+<summary><b></b>Vrijdag 20 november</b></summary>
+
+------------
+<p><b>Practicum CSS grids:</b></p>
+
+
+------------
+
+
+<p><b>Sprites tekenen:</b> Vandaag ben ik begonnen met het tekenen van de sprites voor mijn website, dit heb ik gedaan met Piskel omdat je daar gemakkelijk pixel art op kan tekenen.</p>
+<img width="225" height="317" alt="Screenshot 2026-11-27 074221" src="https://github.com/user-attachments/assets/9f2dd634-5f0f-40e0-bf85-658a8283ab1d" />
+<img width="202" height="218" alt="Screenshot 2026-11-27 074253" src="https://github.com/user-attachments/assets/8c13beb0-8bcc-430f-9ca7-30091c17da88" />
+<img width="203" height="220" alt="Screenshot 2026-11-27 074233" src="https://github.com/user-attachments/assets/a01c2f98-a83c-4dce-813a-57393bb25b1d" />
+
+------------
+
+<p><b>Checkout:</b></p>
+
+</details>
+
+
+
+<details>
+<summary><b>Donderdag 19 november</b></summary>
+
+------------
+
+<b> Practicum mooie kleuren en gradients (deel 2) </b>
+<p>Vandaag ben ik verder gegaan met de opdrachten uit de practicum</p>
+<p><b>Oefening 1:</b> Ik vond de latere sommetjes van deze opdracht best moeilijk, maar door af en toe naar de uitwerkingen te kijken heeft me veel geholpen. </p>
+<img width="1492" height="748" alt="Screenshot 2026-11-20 112827" src="https://github.com/user-attachments/assets/b7b03c30-ea8f-4a6f-8c2b-c35b83202cca" />
+<p><b>Oefening 2:</b></p>
+
+------------
+
+<p><b>Mobile first schetsen</b>Hier zijn 4 mobile first schetsen die ik heb gemaakt. Uiteindelijk heb ik er voor gekozen om schets 1 uit te werken.</p>
+<img width="200" height="150" alt="IMG_2963" src="https://github.com/user-attachments/assets/efc5dda7-78ae-46a4-a52e-4cefc2612543" />
+<img width="200" height="150" alt="IMG_2960" src="https://github.com/user-attachments/assets/1a3a01e6-9a0f-4e07-be9e-b9374fa353d8" />
+<img width="200" height="150" alt="IMG_2961" src="https://github.com/user-attachments/assets/43e88652-4867-4565-ab6b-09922e54f81a" />
+<img width="200" height="150" alt="IMG_2962" src="https://github.com/user-attachments/assets/c14db2cc-a7fe-44bb-8ae3-1d7d9bb6eb2c" />
+
+
+------------
+
+<p><b>Mini Style-guide: </b> gebaseerd op mijn visual research heb ik een mini style-guide gemaakt. Over de font stijl ben ik vrijwel zeker allen de kleuren twijfel ik nog over.</p>
+<img width="525" height="220" alt="Screenshot 2026-11-26 143422" src="https://github.com/user-attachments/assets/c0e7fa75-1b45-4d7b-a91a-7de675d371c6" />
+
+
+------------
+</details>
+
+
+
+<details>
+<summary><b>Woensdag 18 november</b></summary>
 
 ------------
 
@@ -129,207 +299,114 @@ Het is mij niet gelukt om de crazy 8 te maken, ging niet zo goed ben een beetje 
 
 ------------
 
+</details>
 
 
-<h3>Donderdag 19 november</h3>
 
-------------
-
-<b> Practicum mooie kleuren en gradients (deel 2) </b>
-<p>Vandaag ben ik verder gegaan met de opdrachten uit de practicum</p>
-<p><b>Oefening 1:</b> Ik vond de latere sommetjes van deze opdracht best moeilijk, maar door af en toe naar de uitwerkingen te kijken heeft me veel geholpen. </p>
-<img width="1492" height="748" alt="Screenshot 2026-11-20 112827" src="https://github.com/user-attachments/assets/b7b03c30-ea8f-4a6f-8c2b-c35b83202cca" />
-<p><b>Oefening 2:</b></p>
+<details>
+<summary><b>Dinsdag 17 november</b></summary>
 
 ------------
 
-<p><b>Mobile first schetsen</b>Hier zijn 4 mobile first schetsen die ik heb gemaakt. Uiteindelijk heb ik er voor gekozen om schets 1 uit te werken.</p>
-<img width="200" height="150" alt="IMG_2963" src="https://github.com/user-attachments/assets/efc5dda7-78ae-46a4-a52e-4cefc2612543" />
-<img width="200" height="150" alt="IMG_2960" src="https://github.com/user-attachments/assets/1a3a01e6-9a0f-4e07-be9e-b9374fa353d8" />
-<img width="200" height="150" alt="IMG_2961" src="https://github.com/user-attachments/assets/43e88652-4867-4565-ab6b-09922e54f81a" />
-<img width="200" height="150" alt="IMG_2962" src="https://github.com/user-attachments/assets/c14db2cc-a7fe-44bb-8ae3-1d7d9bb6eb2c" />
+<b>Practicum: Light and Dark theme</b>
+<p><b>Oefening 1:</b>Ik heb heel veel aan deze opdrachten gehad, ik snap nu hoe 'custom proporties' werken en hoe 'Light-dark()' werkt. </p>
+<img width="932" height="851" alt="Screenshot 2026-11-17 232752" src="https://github.com/user-attachments/assets/da167903-f414-4a06-bbea-e790c8094259" />
+<img width="938" height="867" alt="Screenshot 2026-11-17 232717" src="https://github.com/user-attachments/assets/36c160dd-7f1b-44fb-99e1-90db017258c4" />
+<p><b>Oefening 2:</b> Voor opdracht 2 geld eigenlijk hetzelfde als wat ik opdracht 1 had gezegd.</p>
+<img width="1911" height="788" alt="Screenshot 2026-11-19 155021" src="https://github.com/user-attachments/assets/c6e13d04-5915-416e-b12d-b946572c7f25" />
+<img width="1917" height="795" alt="Screenshot 2026-11-19 155136" src="https://github.com/user-attachments/assets/4341053e-2ed6-434d-9d13-465bedba11e8" />
 
 
 ------------
 
-<p><b>Mini Style-guide: </b> gebaseerd op mijn visual research heb ik een mini style-guide gemaakt. Over de font stijl ben ik vrijwel zeker allen de kleuren twijfel ik nog over.</p>
-<img width="525" height="220" alt="Screenshot 2026-11-26 143422" src="https://github.com/user-attachments/assets/c0e7fa75-1b45-4d7b-a91a-7de675d371c6" />
+<b>Presentatie voorbereidden</b>
+<p>Ik wist niet precies hoe ik de [presentatie moest formatteren maar ik heb wel 50 foto's
+ uitgekozen gebaseerd op mijn intresses. De eerste bestaat uit mijn interesse en de tweede uit mijn hobby, tekenen.
+Ik wil uiteindelijk dat het onderwerp van mijn digital garden tekening is omdat daar mijn passie ligt.</p>
+<img width="1863" height="981" alt="Screenshot 2026-11-19 210148" src="https://github.com/user-attachments/assets/f8753483-cc18-4c56-9700-0d9648a32de4" />
+<img width="957" height="742" alt="Screenshot 2026-11-19 211604" src="https://github.com/user-attachments/assets/d49efc8f-338e-4b63-ba51-aef0dcc4c136" />
+</details>
 
 
-------------
-
-
-<h3>Vrijdag 20 november</h3>
-
-------------
-<p><b>Practicum CSS grids:</b></p>
-
-
-------------
-
-
-<p><b>Sprites tekenen:</b> Vandaag ben ik begonnen met het tekenen van de sprites voor mijn website, dit heb ik gedaan met Piskel omdat je daar gemakkelijk pixel art op kan tekenen.</p>
-<img width="225" height="317" alt="Screenshot 2026-11-27 074221" src="https://github.com/user-attachments/assets/9f2dd634-5f0f-40e0-bf85-658a8283ab1d" />
-<img width="202" height="218" alt="Screenshot 2026-11-27 074253" src="https://github.com/user-attachments/assets/8c13beb0-8bcc-430f-9ca7-30091c17da88" />
-<img width="203" height="220" alt="Screenshot 2026-11-27 074233" src="https://github.com/user-attachments/assets/a01c2f98-a83c-4dce-813a-57393bb25b1d" />
+<details>
+<summary><b>Maandag 16 november</b></summary>
 
 ------------
+
+<p><b>Website analyse:</b> Bij deze opdracht moesten we kijken naar andere digital garden en invullen hoe webby waren. Hier heb ik een beter idee van gekregen wat ik wel met mijn digital garden wil doen en wat ik er niet mee wil doen. </p>
+<img width="1846" height="1179" alt="IMG_2946" src="https://github.com/user-attachments/assets/8bc28ef7-987a-4248-bfd0-515546b9035a" />
 
 <p><b>Checkout:</b></p>
+<b>Leg uit wat een digital garden is en waarom dat anders is dan een reguliere website.</b>
+<p> Een Digital garden is een persoonlijke online plek, net zoals een echte tuin is je digitale garden altijd aan het groeien, hij is nooit af. Ook in tegenstelling tot normale websites staat niks op chronologische volgorde. </p>
+<b>Leg uit wat een website 'webby' maakt en welke websites jou het meeste inspireren.</b>
+<p>"Webby" houd in hoe een site er uit ziet en of het geschikt is voor het web. De websites die mij het meest inspireren zijn websites met veel interactieve elementen.</p>
+<b>Vertel waar jij mee aan de slag wilt gaan bij het maken van jouw eigen digital garden (let op: dit zijn jouw eerste ideeën, dit kan en mag veranderen in de loop van het programma.</b>
+<p> Voor mijn digital garden wil ik iets met mijn tekeningen doen of met mijn interesses.</p>
 
-<h3>Maandag 23 november</h3>
-
-------------
-
-<p><b>Bi-weekly geek 1:</b> De bi-weekly geek bladen die we tijdens de les hebben ingevuld.</p>
-<img width="200" height="150" alt="IMG_2931" src="https://github.com/user-attachments/assets/0d3679d6-044b-46c8-b2cf-73c51b4fc7a0" />
-<img width="200" height="150" alt="IMG_2932" src="https://github.com/user-attachments/assets/0b6d551f-56b5-441c-a84c-c66846bab2c7" />
-
-------------
-
-<p><b>Checkout:</b></p>
-<b> Leg uit wanneer een website 'lelijk' wordt en geef voorbeelden wat je kan doen om deze 'lelijke' onderdelen te fixen?</b>
+</details>
 
 
-
-<h3>Dinsdag 24 november</h3>
-
-------------
-<p><b>website maken:</b>Ik heb geprobeerd light en dark mode toe te voegen aan mijn website bij de afbeeldingen die ik heb gemaakt. Dit heb ik gedaan door de stappen van oefening 3 van het practicum light en dark toe te passen. Het was me alleen niet gelukt om het gras als achtergrond instellen.
- </p>
- <img width="158" height="68" alt="Screenshot 2026-11-25 003444" src="https://github.com/user-attachments/assets/cc35c000-4694-47d5-97d2-b6155a1f7205" />
- <img width="149" height="50" alt="Screenshot 2026-11-25 001215" src="https://github.com/user-attachments/assets/c39d5944-2071-4379-b2a5-64043e04caf8" />
-
- ------------
-<p><b>Sprites tekenen:</b> Verder heb ik een dark-mode versie gemaakt van al mijn sprites. Ik ben alleen nog niet helemaal blij met de kleuren keuzes dus van sommige dingen ga ik later de dark mode nog aanpassen, maar dat heeft nog geen haast.</p>
-<img width="200" height="198" alt="Screenshot 2026-11-27 075551" src="https://github.com/user-attachments/assets/ee824e08-a1d6-43f0-a476-9a6617752b70" />
-<img width="207" height="210" alt="Screenshot 2026-11-27 075624" src="https://github.com/user-attachments/assets/af21bafb-36be-4e2d-87c0-79968f31e1a6" />
-<img width="233" height="235" alt="Screenshot 2026-11-27 075607" src="https://github.com/user-attachments/assets/b0009b00-f489-466b-9a1d-ca369eafa5f3" />
-
-
-<h3>Woensdag 25 november</h3>
-
- ------------
-
- <p><b>Dark mode digital garden:</b> Door uitleg is het me nu gelukt om het als achtergrond in te stellen. Ook heb ik de light en dark mode voor mijn sprites toegevoegd doormiddel van het picture element. </p>
-<img width="1917" height="927" alt="Screenshot 2026-11-25 120202" src="https://github.com/user-attachments/assets/518017d3-b15a-484d-acb1-457e26f87a07" />
-<img width="1917" height="911" alt="Screenshot 2026-11-25 120145" src="https://github.com/user-attachments/assets/dff75c93-e56b-436f-9ab4-69ab53561ed7" >
-
-
-
-<h3>Donderdag 26 november</h3>
-
- ------------
-
- <p><b></b>Ik heb me vandaag eerst bezig gehouden met ervoor zorgen dat mijn plaatjes buttons worden</p>
- <img width="302" height="218" alt="Screenshot 2026-11-26 141121" src="https://github.com/user-attachments/assets/c328ed21-a430-4275-b7ba-09480ab8fe4d" />
-<img width="217" height="228" alt="Screenshot 2026-11-26 141137" src="https://github.com/user-attachments/assets/58e8ea76-a2f1-4bf2-9646-9df00b70c6cc" />
-<p>Verder wou ik een pop-up maken als je op de knoppen klikt. Na onderzoek doen erna kwam ik er achter dat wat ik bedoelde een pop-over heet, naja zo leer je elke keer weer wat. Ik heb de voorbeelden van W3schools toegevoegd aan mijn code. Ik heb nog wel wat moeite met het aanpassen van de layout van de popover dus die is nog niet heel mooi.</p>
-<img width="355" height="225" alt="Screenshot 2026-11-26 164317" src="https://github.com/user-attachments/assets/4eaef25e-fb7b-4c9f-bf37-98abb6b1fc63" />
-<img width="302" height="221" alt="Screenshot 2026-11-26 212843" src="https://github.com/user-attachments/assets/bc840fde-be4b-4bdd-8daa-8df605e2f99d" />
-<img width="337" height="201" alt="Screenshot 2026-11-26 212825" src="https://github.com/user-attachments/assets/cd7aefbe-913d-4d76-850b-cf5659a662af" />
-<p>Ik heb geprobeerd een menu te maken waar ik via mijn site de light en dark mode kan aanpassen ipv dat ik helemaal naar instellingen moet elke keer. Ik heb de html en css van de practicum opdrachten gepakt, alleen werkt het niet helemaal. Als ik op de knoppen klik verranderd alleen de achtergrond en niet mijn andere afbeeldingen. Om de afbeeldingen te verranderen moet ik wel naar mijn instellingen gaan. Dit ga ik nog oplossen maar ik weet momenteel nog even niet hoe. Mijn vermoede is dat het komt omdat de achtergrond wel via css is gedaan terwijl de afbeeldingen in html zijn gedaan met het picture element</p>
-<img width="231" height="441" alt="Screenshot 2026-11-27 070856" src="https://github.com/user-attachments/assets/1d037c1b-4cc1-45d7-90a4-ddced6c29959" />
-<img width="302" height="221" alt="Screenshot 2026-11-26 212843" src="https://github.com/user-attachments/assets/fb893919-40b6-4a42-8efa-6226897be30a" />
-<img width="465" height="132" alt="Screenshot 2026-11-27 070940" src="https://github.com/user-attachments/assets/7019285e-5a79-4fcf-b102-78528b84be69" />
-<p> Mijn site is helaas nog niet responsive, dus hij werkt niet goed als je op de telefoon zit. Dit moet ik nog aanpassen maar ik kom er niet helemaal uit hoe</p>
-
-<h3>Vrijdag 27 november</h3>
-
- ------------
-<p><b>retrospect resulaten</b> Uit het retrospect kwam dat ik wel lekker op weg. En dat ik de focus moet gaan leggen op het responsive maken van mijn website met media queries en grids</p>
-<img width="390" height="110" alt="Screenshot 2026-12-07 103417" src="https://github.com/user-attachments/assets/f7d9e3de-2f95-4785-874c-097f86c75c99" />
-<b>zelfevaluatie </b>
-
- <h3>Maandag 30 nov</h3>
-<p><b></b>In de les hebben we een analyse gedaan naar cookie cookie concent</p>
-<img width="500" height="375" alt="cookieanalyse" src="https://github.com/user-attachments/assets/f2f73f53-cbe3-4bb8-b6b0-9c1f066b6e1e" />
-<p>In de les hebben we een analyse gedaan naar cookie cookie concent</p>
-<p>Verder moesten we een formulier van Web3forums toevoegen aan onze website/.</p>
-<img width="500" height="250" alt="Screenshot 2026-11-30 143133" src="https://github.com/user-attachments/assets/5e0b33ee-5c89-4a49-8e0d-4bd762b0aaf3" />
-<img width="305" height="50" alt="Screenshot 2026-11-30 143149" src="https://github.com/user-attachments/assets/b9c0dada-9ea8-43e2-b613-30519e4f26a7" />
-
-<p></p>
-<p>Ik had vandaag nog nagevraagd over het light/dark mode probleem maar Justus zij dat dat moeilijke javascript was (voor de system settings) en hij rade dat niet aan en zij dat ik het beter zo kon laten.</p>
-
-<p><b>Checkout</b></p>
-
-<b>Wat zijn HTML landmark role elements?</b>
-<p>HTML landmarks zijn semantische HTML-elementen die worden gebruikt om inhoud op een webpagina te categoriseren voor meer toegankelijkheid .</p>
-
-
-<b>Wat zijn heading elementen en hoe horen deze 'genest' te worden?</b>
-<p>Heading elementen zijn titel elementen die zorgen voor de hiërarchie op de pagina. Het nesten van de elementen houd in dat ze op een logische volgorde gebruikt worden.</p>
-
-<b>Hoe ga jij met cookies om? Beschrijf jouw beweegredenen en of die zijn veranderd na het volgen van deze workshop.</b>
-<p>Voor de workshop klikte ik vaak op 'niet toestaan' of 'alleen essentiële cookies', na de workshop zou ik misschien naar de cookie instellingen gaan en handmatig die dingen installeren.</p>
-
-
- <h3>Dinsdag 1 dec</h3>
-
- ------------
-
- <p><b>Practicum formulieren:</b> Ik heb het practicum formulieren thuis gevolgd. Ik heb alle stappen gedaan die beschreven stonden alleen snapte ik niet helemaal wat ik allemaal aan het doen was. Ik denk ook dat ik zomaar wat fouten heb gemaakt in het volgen van de stappen alleen ik zou niet weten waar. Dit is de niet opgemaakte versie, ik zal hem zo mooier proberen te maken.</p> 
- <img width="947" height="857" alt="Screenshot 2026-12-01 234044" src="https://github.com/user-attachments/assets/1c8e4907-177c-4103-a365-88f8c01f02c9" />
-
-
-<h3>Woensdag 2 dec</h3>
-
-------------
-<p>Vandaag moesten we in de les doormiddel van de screenreader te gebruiken een treinreis bij de ns boeken.</p>
-
-
-<h3>Donderdag 3 dec</h3>
-
-------------
-
-<p><b>Practicum:</b></p>
+<details>
+<summary><b>Vrijdag 13 november</b></summary>
 
 
 ------------
 
-<p><b>Garden updates:</b> Mijn doel vandaag was mijn popovers netter maken aangezien ze niet heel mooi waren. In mijn inspiratie bord heb ik veel oude oude windows elementen. Ik wou graag dat mijn popovers er zo uit gaan zien. Ik probeerde eerst met mijn eigen skills het aan te passen wat niet zo fantastisch ging. Eerste foto is hoe ik begon, 2e is met wat ik zelf probeerde.</p>
-<img width="451" height="212" alt="Screenshot 2026-12-03 213620" src="https://github.com/user-attachments/assets/70ac638a-d140-4ae2-a141-d5649324743a" />
-<img width="371" height="401" alt="Screenshot 2026-12-03 211832" src="https://github.com/user-attachments/assets/e92a1a68-0d31-46a4-8768-016e1400817c" />
-<p>Nadat ik merkte dat dit niet bepaald fantastisch ging bedacht ik me sinds het Windows is dat er ongetwijfeld wel tutorials online staan, ik had gegoogeld op "Windows 98 css" en natuurlijk stonden er heel veel guides voor. En dus heb ik zo de styling van de Windows 98 toegepast op mijn popover element wat er al gelijk een stuk beter uitzag dan mijn element. Ook heb ik gezorgd dat hij door media query responsive is. Hoewel windows 98 en windows xp wel grote inspiraties zijn ben ik wel van plan later de kleuren te veranderen naar iets wat meer bij mijn site past, maar ik ben wel van plan om de stijl te houden. </p>
-<img width="558" height="389" alt="Screenshot 2026-12-03 222549" src="https://github.com/user-attachments/assets/48459950-0336-495c-abce-451c9dfdc66e" />
-<img width="393" height="351" alt="Screenshot 2026-12-03 225554" src="https://github.com/user-attachments/assets/f9da1c9f-a0fb-4fd8-a659-f06d24b00cb9" />
-<p> Met de media query heb ik alleen nog een klein probleempje dat de foto niet zich niet aan het formaat aanpast, maar dit is iets waar ik later na ga kijken.</p>
- <img width="296" height="352" alt="Screenshot 2026-12-03 235752" src="https://github.com/user-attachments/assets/672d1f4c-8286-4e9e-afa0-e1e7bbbb46ff" />
-<p>Ook heb ik een nieuwe schets gemaakt voor wat knoppen die ik aan de zijkant van mijn website wat dan ook pop over elementen worden.</p>
- <img width="200" height="150" alt="IMG_3083" src="https://github.com/user-attachments/assets/9ecc938a-11d5-4127-a23a-16939d23673a" />
-
-
-<h3>Vrijdag 4 dec</h3>
+<b>Practische CSS</b>
+<p>Met deze opdracht leerde we hoe was een lelijke website een iets mooiere website kunnen maken. Ik vond deze opdracht fijn om te doen omdat ik veel code van vorige jaar al weer een beetje was vergeten dus dit was een fijn stukje herhaling.</p>
+<img width="400" height="200" alt="Screenshot 2026-11-19 152646" src="https://github.com/user-attachments/assets/760a18b0-c7fd-4f42-a74d-45ef28e8522d" />
 
 ------------
 
-<p><b>W3C validatie:</b>Ik heb mijn code in de W3C validator gegooid, daaruit heb ik veel info meldingen gekregen ern 3 error meldingen. De meldingen zijn vooral dat ik ben vergeten om een alt tekst bij sommige fotos en dat ik een starter tag heb zonder closing tag. Deze errors zijn vrij makkelijk op te lossen. De info tags zijn dat ik veel onnodige slashes heb gebruikt.</p>
-<img width="862" height="190" alt="Screenshot 2026-12-04 094416" src="https://github.com/user-attachments/assets/1f1bc1a7-99a5-43a7-af49-0e17010ada42" />
-<img width="855" height="323" alt="Screenshot 2026-12-04 094359" src="https://github.com/user-attachments/assets/5dfa1be4-39d3-461e-b5e4-2374af477a03" />
-<p>Ik heb de alt teksten toegevoegd en ik heb de dubbele footer weg gehaald, toen ik op nieuw keek zag ik dat alle errors zijn opgelost.</p>
+<b>CSS: fonts met kleur en effecten</b>
 
-<p><b>Voortgang gesprek: </b>
-Tijdens het voortgang gesprek had ik nog de tip gekregen om van de kleuren die ik gebruik custom properties te maken. En om de naam van "Art Gallery" aan te passen aangezien het nu meer het idee geeft dat er meerdere illustraties op staan. En als tip kreeg ik nog dat ik i.p.v. alleen maar fotos ook tekst kan toevoegen. </p>
+<p><b>Oefening 1:</b> Bij deze opdracht moesten we doormiddel van CSS zorgen dat de tekst op die van het voorbeeld leek. Dit ging me vrij gemakkelijk af.</p>
+<img width="1917" height="1015" alt="Screenshot 2026-11-13 122022" src="https://github.com/user-attachments/assets/38fdfc88-8dc6-4f55-aa90-210cc598a791" />
+<p><b>Oefening 2:</b> Ook bij deze opdracht moesten we de voorbeelden met CSS namaken. Ik vond dit wel een stukje moeilijker dan de opdracht hiervoor, maar ik denk dat hij best goed is gelukt. Ik heb hiervan al een stuk meer mogelijkheden met CSS geleerd.</p>
+<img width="1821" height="950" alt="Screenshot 2026-11-24 161605" src="https://github.com/user-attachments/assets/007caf58-aa83-41b6-ae5b-f72ead9443bb" />
+
+</details>
+
+<details>
+<summary><b>Woensdag 11 november</b></summary>
+
+------------
+
+<b>Interactie</b>
+<p>De opdracht was om een bruikbaar, online formulier van het Wok to Walk menu voor middelgrote schermen. IK heb hem in figma uitgewerkt omdat ik daar snel en gemakkelijk in kan werken. 
+Ik heb inspiratie genomen van bestelzuilen. </p>
+<img width="742" height="771" alt="Screenshot 2026-11-17 143008" src="https://github.com/user-attachments/assets/f17dfcb7-8234-42d4-8b22-4ab033374c3a" />
 
 ------------
 
-<p><b>Practicum:</b></p>
+<b>Schetsen</b>
+
+
+<img width="200" height="150" alt="lijntjes schets" src="https://github.com/user-attachments/assets/860822d5-9742-4124-a570-5cf09d67733f" />
+<img width="200" height="150" alt="IMG_2943" src="https://github.com/user-attachments/assets/73511fa4-3b4e-43bd-9862-96642904c271" />
+<img width="150" height="200" alt="IMG_2941" src="https://github.com/user-attachments/assets/f72ead32-be7e-441e-a85f-9da49fd74157" />
+
+</details>
+
+
+<details>
+<summary><b>Maandag 9 november | Checkout </b> </summary>
 
 ------------
 
-<p><b>Checkout</b></p>
+<b>Wat is een source hosting platform is
+en voor welke heb jij gekozen?</b>
+<p> Een source hosting platform is een digitale plek om code op te slaan. Ik heb zelf voor Github gekozen omdat dat werd aangeraden in de les </p>
+<b>Welke domeinnaam heb jij gekozen en
+hoe heb je die gekoppeld aan jouw
+pagina?</b>
+<p> Ik heb voor de domeinnaam "strawb3rryb3ar" gekoppeld aan mijn pagina omdat de naam is die ik online gebruik.
+Ik heb het gekoppeld door DNS adressen aan te passsen. </p>
+<b>Hoe kan je aanpassingen aan jouw
+pagina maken en hoe zorg je er voor
+dat die op het web gepubliceerd
+worden?</b>
+<p>Het word gepubliceerd door de aanpassingen die ik in de code heb gemaakt te committen.</p>
 
-<b>Wat is HTML validatie, waarom is het belangrijk en hoe heb je dat vandaag uitgevoerd?</b>
-<p>HTML validatie is het controleren van je HTML-code op fouten tegen officiële web standaarden. Ik heb het uitgevoerd door mijn code in de W3C validator te stoppen</p>
-<b> Welke dingen vielen je op? </b>
-<p>Het viel mijn op dat de meeste van mijn errors eigenlijk op hetzelfde sloegen, ik was mijn alt tekst vergeten. Voor de rest waren het vooral info meldingen</p>
-<b>Welke feedback heb je ontvangen tijdens het gesprek met je docenten?</b>
-<p>Staat hierboven al vermeld bij 'voortgang gesprek'</p>
-
-<h3>Maandag 7 dec</h3>
-
-------------
-<p><b>screen reader test:</b> Tijdens de screenreader testen spreekt mijn screenreader alleen op mijn website Nederlands terwijl mijn html lang op Engels staat geïnstalleerd (en al mijn teksten ook Engels zijn) dus dat klinkt wel bijzonder is is moeilijk te begrijpen T-T .
-Vasillus snapte ook niet helemaal wat er aan de hand was. edit: Toen ik later weer probeerde stond het document wel in het engels.
-Ik ben verder eigenlijk met mijn website niet veel problemen tegengekomen op mijn screenreader.</p>
+</details>
