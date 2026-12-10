@@ -206,8 +206,10 @@ textarea:valid:focus {
 }
 
 /* navbar */
-nav {
+ul {
   display: grid;
+  /* grid-template-columns: repeat(12, 1fr);
+  grid-template-rows: repeat(8, 1fr); */
 }
 
 /* images */
@@ -219,25 +221,54 @@ nav {
 }
 
 .personaimg {
-  max-width: 300px;
+  max-width: 500px;
   height: auto;
   display: block;
   margin: auto;
+  position: absolute;
 }
 
-.blueflowerimg {
-  max-width: 300px;
-  height: auto;
-  display: block;
-  margin: auto;
+/* blue flower styling */
+.blueflowerbut {
+  position: absolute;
+  right: calc(100% - 70em);
+  top: 40vh;
+  width: 30em;
+  border: none;
+  background: transparent;
+  z-index: 2;
 }
 
-.creepyflowerimg {
-  max-width: 300px;
-  height: auto;
-  display: block;
-  margin: auto;
+.blueflowerbut :hover {
+  transform: translateY(-10px);
 }
+
+.blueflowerbut img {
+  max-width: 300px;
+}
+
+/* creepy flower styling */
+.creepyflowerbut {
+  position: absolute;
+  right: calc(111% - 50em);
+  top: 2vh;
+  width: 2em;
+  border: none;
+  background: transparent;
+  z-index: 2;
+}
+
+.creepyflowerbut :hover {
+  transform: translateY(-10px);
+}
+
+.creepyflowerbut img {
+  max-width: 300px;
+}
+
+/* @media (max-width: 600px) {
+ 
+} */
 
 /* background image */
 body {
@@ -288,21 +319,22 @@ main {
     padding: 0;
   }
 
-  .flowers {
+  /* .flowers {
     background: none;
     border: none;
     padding: 0;
     cursor: pointer;
-  }
+  } */
 
-  .flowers:hover {
+  /* .flowers:hover {
     transform: translateY(-10px);
-  }
+  } */
 
   /**************************
 * MARK: popovers flowers
 **************************/
   [popover] {
+    transition:;
     box-sizing: border-box;
     width: min(1000px, 95vw);
     height: min(700px, 90vh);
