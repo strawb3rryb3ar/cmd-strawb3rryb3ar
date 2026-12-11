@@ -90,7 +90,26 @@ En het helpt ook niet dat ik erg eigenwijs ben en het beschamend vind om hulp te
 Vasillus snapte ook niet helemaal wat er aan de hand was. edit: Toen ik later weer probeerde stond het document wel in het engels.</p>
 <p>Ik ben er achter gekomen dat mijn alt teksten vrij onduidelijk zijn.</p>
 
-<p>fotos van dingen, checkout toevoegen</p>
+------------
+
+<p>fotos van dingen teovoegen (bi-weekly geek en dat blad over toegankelijkheid) </p>
+
+
+------------
+<p><b>Checkout:</b></p>
+
+<b>Waar staat WCAG en A11y voor?</b>
+<p>WCAG staat voor Web Content Accessibility Guidelines en A11y staat voor Accessibility.</p>
+
+<b>Wat vind je lastiger, je laptop/websites alleen met een toetsenbord bedienen of met een screenreader? Waarom? Waar moet je nog mee oefenen?</b>
+<p>Ik vind het erg lastig om met mijn toetsenbord te werken. Veel shortcuts ken ik niet en ik vind het tabben gewoon moeilijk/irritant. Ik denk dat hoe meer je oefent hoe beter je het kan beheersen.</p>
+<b>Met welke beperking rekening houden vind je het meest lastig? 
+Vind je dat je beperkt wordt in wat je kunt ontwerpen?
+Of heb je wellicht al manieren gevonden om vanuit een solide basis - die voor iedereen toegankelijk is - allemaal leuke en mooie extra's toe te voegen als je bezoekers dat goed vinden?</b>
+<p></p>
+
+------------
+
 </details>
 
 
