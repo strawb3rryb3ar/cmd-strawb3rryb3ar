@@ -1,12 +1,27 @@
+<details>
+ <summary><b>Vrijdag 11 dec</b></summary>
+ 
+------------
+
+
+------------
+ 
+</details>
+
 
 <details>
 <summary><b>Donderdag 10 dec</b></summary>
 
 ------------
 
+<b>Website updates:</b>
 <p>Ik ben vandaag eerst begonnen met het updaten van mijn read me, sinds ik het al een aantal dagen vergeten was...
-Ik heb ook voorbeeld genomen aan de read me van Mats (die in de les als voorbeeld was gebruikt) omdat ik de details en summary elementen wel fijn en overzichtelijk vind.</p>
+Ik heb ook voorbeeld genomen aan de read me van Mats (die in de les als voorbeeld was gebruikt) omdat ik de details en summary elementen wel fijn en overzichtelijk vind. Het is me nog niet gelukt om mijn hele read me bij te werken maar ik heb een lijstje gemaakt met wat ik er allemaal nog in moet zetten.</p>
 <p>Verder ben ik verder gegaan met het proberen te positioneren van mijn bloemen wat na heel veel uren (soort van) gelukt is. Alleen nu zijn de bloemen niet meer responsive en niet meer in beeld te zien. Dit moet ik met media queries gaan oplossen, ik heb al verschillende pogingen gedaan maar niks lukte. Ik heb nu via position geprobeerd. Maar aangezien het niet goed lukt ga ik het maar met grid proberen. Omdat we daar al veel practica over hebben gehad met de hoop dat het dan wel gaat lukken.</p>
+
+<img width="512" height="453" alt="Screenshot 2026-12-10 225910" src="https://github.com/user-attachments/assets/d85bcf28-5f39-4989-9dfc-84bdcd8dca76" />
+<img width="243" height="242" alt="Screenshot 2026-12-10 222927" src="https://github.com/user-attachments/assets/d5176636-bcbb-409d-85f0-129f3b103659" />
+
 
 
 ------------
@@ -15,9 +30,6 @@ Ik heb ook voorbeeld genomen aan de read me van Mats (die in de les als voorbeel
 Ik heb vanuit mezelf al een best traag werk tempo.
 En het helpt ook niet dat ik erg eigenwijs ben en het beschamend vind om hulp te vragen dus ik ben vaak extreem lang met dingen bezig, en soms dus misschien wat langer dan nodig.</p>
 
-
-
-------------
 
 
 ------------
@@ -52,8 +64,22 @@ En het helpt ook niet dat ik erg eigenwijs ben en het beschamend vind om hulp te
 
 <details>
 <summary><b>Dinsdag 8 dec</b></summary>
- <p>Ik moet mijn dingen er nog inzetten mijn excuses
- aanpassingen formulier, practicum etc etc</p>
+
+------------
+
+ <p><b>Practicum toegankelijkheid:</b> Bij dit practicum werden de opdrachten minder voorgekauwd dan bij de andere practica, en dat viel me best tegen. Aangezien ik wel al de andere practica heb gevolgd hoor ik al deze dingen wel te weten, maar nu moest ik bij elke opdracht wel goed nadenken, en vaak toch bij de andere practica spieken. Ik heb de toegankelijkheid dingen nog niet toegepast op mijn website. Het enige wat ik wel heb gedaan is gezorgd dat mijn alt teksten zo duidelijk mogelijk zijn zodat mensen wel weten wat ze doen, want ik kwam er achter dat 'blue pixelated flower' voor mensen met een screenreader niet heel veel verteld. (nou zijn de bloem knoppen ook voor mensen zonder screenreader erg onduidelijk, een introductie tekst is nog wel handig om in de toekomst toe te voegen.</p>
+<img width="480" height="398" alt="Screenshot 2026-12-11 071502" src="https://github.com/user-attachments/assets/a8e1dc8a-9b7e-48b5-926f-da1064f58ca1" />
+<img width="370" height="51" alt="Screenshot 2026-12-11 072910" src="https://github.com/user-attachments/assets/d10c9514-a277-4704-8f14-9e005f81fdff" />
+
+
+------------
+ <b>Website aanpassingen:</b>
+ <p> Ik heb mijn formulier aangepast. Er zijn nog wel enkele dingen die ik moet veranderen zoals de submit knop en ik wil iets meer ruimte tussen alle input dingen creëren.</p>
+<img width="624" height="390" alt="Screenshot 2026-12-11 074435" src="https://github.com/user-attachments/assets/75a23662-6f12-4751-ac27-c2c64829360d" />
+
+
+------------
+ 
 </details>
 
 <details>
@@ -61,8 +87,8 @@ En het helpt ook niet dat ik erg eigenwijs ben en het beschamend vind om hulp te
 
 ------------
 <p><b>screen reader test:</b> Tijdens de screenreader testen spreekt mijn screenreader alleen op mijn website Nederlands terwijl mijn html lang op Engels staat geïnstalleerd (en al mijn teksten ook Engels zijn) dus dat klinkt wel bijzonder is is moeilijk te begrijpen T-T .
-Vasillus snapte ook niet helemaal wat er aan de hand was. edit: Toen ik later weer probeerde stond het document wel in het engels.
-Ik ben verder eigenlijk met mijn website niet veel problemen tegengekomen op mijn screenreader.</p>
+Vasillus snapte ook niet helemaal wat er aan de hand was. edit: Toen ik later weer probeerde stond het document wel in het engels.</p>
+<p>Ik ben er achter gekomen dat mijn alt teksten vrij onduidelijk zijn.</p>
 
 <p>fotos van dingen, checkout toevoegen</p>
 </details>
@@ -73,7 +99,7 @@ Ik ben verder eigenlijk met mijn website niet veel problemen tegengekomen op mij
 
 ------------
 
-<p><b>W3C validatie:</b>Ik heb mijn code in de W3C validator gegooid, daaruit heb ik veel info meldingen gekregen ern 3 error meldingen. De meldingen zijn vooral dat ik ben vergeten om een alt tekst bij sommige fotos en dat ik een starter tag heb zonder closing tag. Deze errors zijn vrij makkelijk op te lossen. De info tags zijn dat ik veel onnodige slashes heb gebruikt.</p>
+<p><b>W3C validatie:</b> Ik heb mijn code in de W3C validator gegooid, daaruit heb ik veel info meldingen gekregen ern 3 error meldingen. De meldingen zijn vooral dat ik ben vergeten om een alt tekst bij sommige fotos en dat ik een starter tag heb zonder closing tag. Deze errors zijn vrij makkelijk op te lossen. De info tags zijn dat ik veel onnodige slashes heb gebruikt.</p>
 <img width="862" height="190" alt="Screenshot 2026-12-04 094416" src="https://github.com/user-attachments/assets/1f1bc1a7-99a5-43a7-af49-0e17010ada42" />
 <img width="855" height="323" alt="Screenshot 2026-12-04 094359" src="https://github.com/user-attachments/assets/5dfa1be4-39d3-461e-b5e4-2374af477a03" />
 <p>Ik heb de alt teksten toegevoegd en ik heb de dubbele footer weg gehaald, toen ik op nieuw keek zag ik dat alle errors zijn opgelost.</p>
@@ -84,8 +110,16 @@ Ik ben verder eigenlijk met mijn website niet veel problemen tegengekomen op mij
 Tijdens het voortgang gesprek had ik nog de tip gekregen om van de kleuren die ik gebruik custom properties te maken. En om de naam van "Art Gallery" aan te passen aangezien het nu meer het idee geeft dat er meerdere illustraties op staan. En als tip kreeg ik nog dat ik i.p.v. alleen maar fotos ook tekst kan toevoegen. </p>
 
 ------------
+<p><b>website aanpassingen</b> Vandaag heb ik een icoon voor mijn contact formulier getekend en het formulier in een popover gestopt.
+</p>
+<img width="528" height="415" alt="Screenshot 2026-12-04 103506" src="https://github.com/user-attachments/assets/27856628-fa90-4999-981f-3a793c3f41dc" />
+ <img width="891" height="331" alt="Screenshot 2026-12-09 100109" src="https://github.com/user-attachments/assets/0ba826ad-270d-4e11-ab22-e41df725c8bc" />
 
-<p><b>Practicum:</b></p>
+
+
+------------
+
+<p><b>Practicum:</b> moet ik nog toevoegen</p>
 
 ------------
 
