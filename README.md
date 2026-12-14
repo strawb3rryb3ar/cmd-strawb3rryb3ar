@@ -1,8 +1,59 @@
 <details>
+ <summary><b>Maandag 14 dec</b></summary>
+ 
+------------
+<p><b>les opdrachten:</b></p>
+
+
+------------
+
+<p><b>Checkout:</b></p>
+
+**Leg uit wat er met de volgende termen bedoeld wordt: kerning, tracking, leading, flush-left, flush-right, centered, justified, indent, outdent, modular scale, movable type, focus punt, vijf soorten contrast, spatial tension.**
+<p>
+ <ul>
+  <li>Kerning</li>
+  <li>Leading</li>
+   <li>flush-left</li>
+   <li>flush-right</li>
+  <li>centered</li>
+  <li>justified</li>
+  <li>indent</li>
+  <li>outdent</li>
+  <li>modular scale</li>
+  <li>Movable type</li>
+  <li>Focus punt</li>  
+  <li>vijf soorten contrast</li>
+  <li>spatial tension</li>
+ </ul>
+</p>
+
+**Wat is jouw ideale regellengte (measure)**
+<p>antwoord</p>
+
+**Als je in een ontwerp maar één variabele tot je beschikking had om hiërarchie aan te brengen (grootte, plaatsing, spacing, lettersoorten), welke zou je dan gebruiken en waarom?**
+<p>antwoord</p>
+
+------------
+
+</details>
+
+
+<details>
  <summary><b>Vrijdag 11 dec</b></summary>
  
 ------------
+<p><b>Retrospect:</b></p>
 
+------------
+
+<p><b>Zelfevaluatie:</b></p>
+
+------------
+
+<p><b>Website updates:</b></p>
+
+<p>Ik heb een roze bloem erbij gemaakt. Verder heb ik de dark mode van de blauwe bloem nog aangepast omdat ik er niet blij mee was. En ik heb de bestanden van alle bloemen kleiner gemaakt omdat er veel wit ruimte om de bloemen heen stond.</p>
 
 ------------
  
