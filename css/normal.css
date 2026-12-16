@@ -34,6 +34,9 @@ html {
   --shadow-content:
     inset -1px -1px #fff, inset 1px 1px #808080, inset -2px -2px #dfdfdf,
     inset 2px 2px #0a0a0a;
+
+  /* light-dark */
+  color-scheme: light dark;
 }
 
 /* light-dark */
@@ -44,10 +47,6 @@ html:has([value="light"]:checked) {
 
 html:has([value="dark"]:checked) {
   color-scheme: dark;
-}
-
-html {
-  color-scheme: light dark;
 }
 
 /**************************
@@ -244,7 +243,7 @@ ul {
 }
 
 .blueflowerbut img {
-  max-width: 300px;
+  max-width: 200px;
 }
 
 /* creepy flower styling */
@@ -264,6 +263,25 @@ ul {
 
 .creepyflowerbut img {
   max-width: 300px;
+}
+
+/* pink flower styling */
+.pinkflowerbut {
+  position: absolute;
+  right: calc(100% - 90em);
+  top: 40vh;
+  width: 30em;
+  border: none;
+  background: transparent;
+  z-index: 2;
+}
+
+.pinkflowerbut :hover {
+  transform: translateY(-10px);
+}
+
+.pinkflowerbut img {
+  max-width: 200px;
 }
 
 /* @media (max-width: 600px) {
