@@ -1,4 +1,61 @@
 <details>
+ <summary><b>Sprint 3 | Vrijdag 18 dec</b></summary>
+</details>
+
+
+<details>
+ <summary><b>Sprint 3 | Donderdag 17 dec</b></summary>
+ 
+ ------------
+**Website updates**
+
+<p><b>Header:</b> Ik had toch een nieuw idee voor mijn website, en dat is het toevoegen van een header, dat leek me handig omdat mijn website door de lyrics opdracht nu sowieso nieuwe paginas er aan gelinkt gaat hebben. Om de header te maken ben ik terug gaan kijken naar de code van het 'Practicum Position + Dialogs</p>
+<img width="196" height="403" alt="image" src="https://github.com/user-attachments/assets/75357b1f-710d-4820-84a2-ca29228c1e0c"/>
+
+<p><b>Achtergrond:</b> Ik heb de achtergrond een beetje aangepast en een poging gedaan om hem ook op mobiel werkend te krijgen. Ik heb 2 nieuwe versies gemaakt van mijn achtergrond voor mobiel omdat je op mobiel alleen maar een witte achtergrond ziet. Ik heb het gedaan met mediaquery, ik ben alleen bang dat ik het alsnog verkeerd heb gedaan omdat zelfs na de aanpassingen de mobiele website nog steeds geen achtergrond heeft.</p>
+<img width="474" height="185" alt="Screenshot 2026-12-17 230540" src="https://github.com/user-attachments/assets/a7ddafaa-f248-414c-9a26-9c9abd8532ab" />
+<img width="372" height="266" alt="Screenshot 2026-12-17 235853" src="https://github.com/user-attachments/assets/20642279-663e-47b2-b86a-a5bad86160fe" />
+<img width="147" height="298" alt="IMG_3268" src="https://github.com/user-attachments/assets/3d919a8b-a97c-4c70-a395-2782165ecdc6" />
+
+
+
+
+
+
+ ------------
+ 
+</details>
+
+
+
+<details>
+ <summary><b>Sprint 3 | Woensdag 16 dec</b></summary>
+
+ ------------
+ 
+ <p><b>Practicum:</b></p>
+
+ ------------
+ **Checkout**
+
+**Waarom is het goed om een grid in je ontwerp toe te passen? Noem een reden voor de ontwerper en een voor de bezoeker.**
+<p>Het is goed im een grid toe te passen in je ontwerp als
+ontwerper:
+bezoeker: 
+</p>
+
+Noem drie manieren om chaos in je ontwerp te voorkomen.
+Hoeveel gekkigheid moet er in je werk zitten
+
+</details>
+
+
+
+
+
+
+
+<details>
  <summary><b>Sprint 3 | Dinsdag 15 dec</b></summary>
 
  ------------
