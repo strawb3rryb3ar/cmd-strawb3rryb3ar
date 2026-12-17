@@ -62,8 +62,13 @@ bezoeker:
  <summary><b>Sprint 3 | Dinsdag 15 dec</b></summary>
 
  ------------
- 
- <p>Ik heb vandaag de focus gelegd op mijn read me helemaal bij te werken</p>
+ <p>Ik heb een stukje van mijn liedje geprobeerd te vertalen naar html css, het is niet heel bijzonder, misschien omdat ik hier niet heel creatief in ben? En omdat we deze week nog niet echt kleur en animaties mochten gebruiken.</p>
+<img width="475" height="228" alt="Screenshot 2026-12-18 003810" src="https://github.com/user-attachments/assets/df947dd9-b83f-4355-8eb7-bd6de83c2db7" />
+<img width="238" height="356" alt="Screenshot 2026-12-18 004228" src="https://github.com/user-attachments/assets/6f86f0fd-2967-4d1c-b258-679e8ead48dc" />
+<img width="416" height="203" alt="Screenshot 2026-12-18 004244" src="https://github.com/user-attachments/assets/2797d3ff-d1cc-45e2-915d-42cbd6e138f0" />
+
+
+ <p>Verder ben ik mijn readme een beetje gaan updaten, want dat vergeet ik dus best regelmatig. Helaas is hij nog steeds niet helemaal bij.</p>
 
  ------------
 
@@ -77,7 +82,7 @@ bezoeker:
  
 ------------
 <p><b>les opdrachten:</b></p>
-
+ik moet de dingem van de les nog ff toevoegen
 
 ------------
 
