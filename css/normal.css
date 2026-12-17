@@ -76,7 +76,7 @@ header {
   top:0;
   position: sticky;
   z-index: 10;
-    backdrop-filter:blur(4px);
+  backdrop-filter:blur(4px);
  
 }
 
@@ -362,8 +362,8 @@ body {
 
       @media (max-width: 600px) {
     background-image: light-dark(
-    url(../images/background-light.png),
-    url(../images/background-dark.png)
+    url(../images/background_light_mobile.png),
+    url(../images/background_dark_mobile.png)
   );
   }
       }
