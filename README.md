@@ -12,7 +12,7 @@
 <p><b>Header:</b> Ik had toch een nieuw idee voor mijn website, en dat is het toevoegen van een header, dat leek me handig omdat mijn website door de lyrics opdracht nu sowieso nieuwe paginas er aan gelinkt gaat hebben. Om de header te maken ben ik terug gaan kijken naar de code van het 'Practicum Position + Dialogs</p>
 <img width="196" height="403" alt="image" src="https://github.com/user-attachments/assets/75357b1f-710d-4820-84a2-ca29228c1e0c"/>
 
-<p><b>Achtergrond:</b> Ik heb de achtergrond een beetje aangepast en een poging gedaan om hem ook op mobiel werkend te krijgen. Ik heb 2 nieuwe versies gemaakt van mijn achtergrond voor mobiel omdat je op mobiel alleen maar een witte achtergrond ziet. Ik heb het gedaan met mediaquery, ik ben alleen bang dat ik het alsnog verkeerd heb gedaan omdat zelfs na de aanpassingen de mobiele website nog steeds geen achtergrond heeft.</p>
+<p><b>Achtergrond:</b> Ik heb de achtergrond een beetje aangepast en een poging gedaan om hem ook op mobiel werkend te krijgen. Ik heb 2 nieuwe versies gemaakt van mijn achtergrond voor mobiel omdat je op mobiel alleen maar een witte achtergrond ziet. Ik heb het gedaan met mediaquery, ik ben alleen bang dat ik het alsnog verkeerd heb gedaan omdat zelfs na de aanpassingen de mobiele website nog steeds geen achtergrond heeft. Maar wellicht komt het omdat de site nog steeds niet responsieve is.</p>
 <img width="474" height="185" alt="Screenshot 2026-12-17 230540" src="https://github.com/user-attachments/assets/a7ddafaa-f248-414c-9a26-9c9abd8532ab" />
 <img width="372" height="266" alt="Screenshot 2026-12-17 235853" src="https://github.com/user-attachments/assets/20642279-663e-47b2-b86a-a5bad86160fe" />
 <img width="147" height="298" alt="IMG_3268" src="https://github.com/user-attachments/assets/3d919a8b-a97c-4c70-a395-2782165ecdc6" />
@@ -44,8 +44,11 @@ ontwerper:
 bezoeker: 
 </p>
 
-Noem drie manieren om chaos in je ontwerp te voorkomen.
-Hoeveel gekkigheid moet er in je werk zitten
+**Noem drie manieren om chaos in je ontwerp te voorkomen.**
+<p>1. Grids 2.</p>
+
+**Hoeveel gekkigheid moet er in je werk zitten**
+<p>Zoveel als je wilt? Ik snap niet helemaal wat er met deze vraag word bedoelt heel eerlijk gezegd.</p>
 
 </details>
 
@@ -103,7 +106,7 @@ Hoeveel gekkigheid moet er in je werk zitten
 <p>antwoord</p>
 
 **Als je in een ontwerp maar één variabele tot je beschikking had om hiërarchie aan te brengen (grootte, plaatsing, spacing, lettersoorten), welke zou je dan gebruiken en waarom?**
-<p>antwoord</p>
+<p>Ik denk dat ik dan voor </p>
 
 ------------
 
@@ -118,8 +121,8 @@ Hoeveel gekkigheid moet er in je werk zitten
 
 
 
-<img width="5712" height="4284" alt="IMG_3191" src="https://github.com/user-attachments/assets/01f993eb-dd0b-4f20-b469-b82ae9b42d97" />
-<img width="5712" height="4284" alt="IMG_3194" src="https://github.com/user-attachments/assets/34551aa3-12cb-4782-bf16-a80b4351946b" />
+<img width="357" height="267" alt="IMG_3191" src="https://github.com/user-attachments/assets/01f993eb-dd0b-4f20-b469-b82ae9b42d97" />
+<img width="357" height="267" alt="IMG_3194" src="https://github.com/user-attachments/assets/34551aa3-12cb-4782-bf16-a80b4351946b" />
 
 
 
@@ -223,12 +226,14 @@ Vasillus snapte ook niet helemaal wat er aan de hand was. edit: Toen ik later we
 
 ------------
 
-<p>bi-weekly geek </p>
+<p><b>bi-weekly geek</b> Ik heb de bi-weekly geek samen met Romee, Thanja en Emily gedaan.</p>
 
 <img width="357" height="267" alt="IMG_3149" src="https://github.com/user-attachments/assets/9bd7f808-0af0-4c3e-b3d8-05acb0fb08e8" />
 <img width="357" height="267" alt="IMG_3151" src="https://github.com/user-attachments/assets/9a6f999e-37cd-4630-90ba-f6cc567caf8a" />
 
-<p> blad over toegankelijkheid, tekst volgt nog</p>
+------------
+
+<p>IK heb het blad van de toegankelijkheid samen met Thanja en Romee ingevuld. Veel punten voldoen al aan wat moet maar ook wel een aantal dingen niet. Dingen die nog beter kunnen hebben we er onder geschreven als comments, deze dingen ga ik uiterraard dus nog aanpassen. Maar ook heel veel dingen van mijn website zijn niet van toepassing met er op dit blad staat sinds die inhoud van mijn site vrij gelimiteerd is dus dan heb je denk ik al snel dat het wel aan veel eisen voldoet.</p>
 <img width="267" height="357" alt="IMG_3152" src="https://github.com/user-attachments/assets/c2fc6f30-63e3-414b-adb3-f2d5003e6d57" />
 <img width="267" height="357" alt="IMG_3153" src="https://github.com/user-attachments/assets/b5cabe0b-1bba-4d3a-9fde-51f37b79e4e6" />
 <img width="267" height="357" alt="IMG_3155" src="https://github.com/user-attachments/assets/2a2a3d48-ca09-477a-99d4-8f5553356082" />
@@ -245,10 +250,11 @@ Vasillus snapte ook niet helemaal wat er aan de hand was. edit: Toen ik later we
 
 <b>Wat vind je lastiger, je laptop/websites alleen met een toetsenbord bedienen of met een screenreader? Waarom? Waar moet je nog mee oefenen?</b>
 <p>Ik vind het erg lastig om met mijn toetsenbord te werken. Veel shortcuts ken ik niet en ik vind het tabben gewoon moeilijk/irritant. Ik denk dat hoe meer je oefent hoe beter je het kan beheersen.</p>
+
 <b>Met welke beperking rekening houden vind je het meest lastig? 
 Vind je dat je beperkt wordt in wat je kunt ontwerpen?
 Of heb je wellicht al manieren gevonden om vanuit een solide basis - die voor iedereen toegankelijk is - allemaal leuke en mooie extra's toe te voegen als je bezoekers dat goed vinden?</b>
-<p></p>
+<p>Ik denk dat ik het moeilijkste vind voor mensen ontwerpen die last hebben van visuele beperkingen, omdat er zo veel varianten van zijn kleurenblindheid en andere soorten oog problemen, is het moeilijk om met alles rekening te houden. De beste manier om dit 'soort van' op te lossen is je site vaak checken met tools zoals colarblindly en gebaseerd daarop kleuren en contrast aanpassen.</p>
 
 ------------
 
@@ -282,7 +288,7 @@ Tijdens het voortgang gesprek had ik nog de tip gekregen om van de kleuren die i
 
 ------------
 
-<p><b>Practicum:</b> moet ik nog toevoegen</p>
+<p><b>Practicum Position + Dialogs:</b> moet ik nog toevoegen</p>
 
 ------------
 
