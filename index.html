@@ -18,44 +18,32 @@
         defer
       ></script>
     </head>
+
+
     <body>
+
+      <!-- header -->
       <header>
         <h1>strawb3rry's art garden</h1>
 
-        <!-- light dark mode -->
-        <form class="light-dark">
-          <label for="system-mode">
-            <input
-              type="radio"
-              id="system-mode"
-              name="color-theme"
-              value="auto"
-              checked
-            />
-            auto
-          </label>
-          <label for="light-mode">
-            <input
-              type="radio"
-              id="light-mode"
-              name="color-theme"
-              value="light"
-            />
-            light
-          </label>
-          <label for="dark-mode">
-            <input
-              type="radio"
-              id="dark-mode"
-              name="color-theme"
-              value="dark"
-            />
-            dark
-          </label>
-        </form>
+        <nav>
+          <ul>
+            <li> <a href="index.html">Home</a></li>
+            <li> <a href="#">About Me</a></li>
+            <li><a href="#">Interests</a></li>
+            <li>
+              <a href="./song/intergalactic.html">Lyrics</a>
+            </li>
+                      </ul>
+        </nav>
+      </header>
 
-        <!-- formicon -->
-        <button popovertarget="form" class="icons">
+
+      <!-- main -->
+      <!-- image buttons met popovers -->
+      <main>
+  <!-- form icon -->
+                <button popovertarget="form" class="icons">
           <picture>
             <source
               srcset="images/formicon_light.png"
@@ -67,10 +55,10 @@
               alt="form page icon, click to access the contact form"
             />
           </picture>
-        </button>
+               </button>
 
         <!-- popover formulier met form -->
-        <div id="form" popover class="formulierpop">
+              <div id="form" popover class="formulierpop">
           <header class="title-bar">
             <span class="title">form</span>
             <button popovertarget="form" popovertargetaction="hide">X</button>
@@ -120,11 +108,8 @@
               <button class="submit">Submit</button>
             </form>
           </div>
-        </div>
-      </header>
+              </div>
 
-      <!-- image buttons met popovers -->
-      <main>
         <nav>
           <ul class="no-bullets">
             <!-- persona button -->

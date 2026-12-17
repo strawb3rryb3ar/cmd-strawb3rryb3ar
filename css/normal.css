@@ -49,9 +49,72 @@ html:has([value="dark"]:checked) {
   color-scheme: dark;
 }
 
+
+
+
+/* body  */
+{
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+}
+
+/**************************
+* MARK: Header
+**************************/
+
+/* header styling */
+header {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 1em;
+  padding: 1em;
+  background: var(--title-bar);
+  top:0;
+  position: sticky;
+  z-index: 10;
+    backdrop-filter:blur(4px);
+ 
+}
+
+header ul {
+     list-style-type: none
+  
+}
+
+header a {
+  
+  font-size:1.5em;
+  font-weight:700;
+  text-decoration:none;
+  text-transform:uppercase;
+  color:white;
+}
+
+header a:hover {
+  text-decoration:underline;  
+}
+
+
+
 /**************************
 * MARK: Formulier styling
 **************************/
+
+.icons {
+  max-width: 20px;
+  background: none;
+  border: none;
+  padding: 0;
+  cursor: pointer;
+}
+
+.icons:hover {
+  transform: translateY(-5px);
+}
 
 .formulier form {
   max-width: 1em;
@@ -207,8 +270,6 @@ textarea:valid:focus {
 /* navbar */
 ul {
   display: grid;
-  /* grid-template-columns: repeat(12, 1fr);
-  grid-template-rows: repeat(8, 1fr); */
 }
 
 /* images */
@@ -249,9 +310,9 @@ ul {
 /* creepy flower styling */
 .creepyflowerbut {
   position: absolute;
-  right: calc(111% - 50em);
-  top: 2vh;
-  width: 2em;
+  right: calc(90% - 70em);
+  top: 40vh;
+  width: 7em;
   border: none;
   background: transparent;
   z-index: 2;
@@ -296,28 +357,18 @@ body {
     url(../images/background-dark.png)
   );
 
-  background-size: cover;
-}
+  background-size: 30%;
+   background-repeat: repeat;
 
-/**************************
-* MARK: Header
-**************************/
+      @media (max-width: 600px) {
+    background-image: light-dark(
+    url(../images/background-light.png),
+    url(../images/background-dark.png)
+  );
+  }
+      }
+    
 
-header {
-  position: right;
-}
-
-.icons {
-  max-width: 20px;
-  background: none;
-  border: none;
-  padding: 0;
-  cursor: pointer;
-}
-
-.icons:hover {
-  transform: translateY(-5px);
-}
 
 /**************************
 * MARK: Footer

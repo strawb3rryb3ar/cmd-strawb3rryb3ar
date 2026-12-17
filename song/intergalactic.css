@@ -1,0 +1,57 @@
+/* MARK: fonts */
+@font-face {
+  font-family: "Seraphs";
+  src: url("font/SeraphsVF.woff2") format("woff2"); /* Modern Browsers */
+}
+/* MARK: items */
+body {
+  font-family: "Seraphs";
+  font-size: 45px;
+  background-color: rgb(174, 217, 255);
+}
+
+main {
+  text-align: center;
+
+  .intergalactic {
+    letter-spacing: 30%;
+  }
+
+  .planetary {
+    letter-spacing: -1px;
+    font-weight: bold;
+  }
+
+  .anotherD1 {
+    color: rgb(174, 217, 255);
+    text-shadow: 2px 0px 2px #000000;
+    font-weight: bold;
+    font-size: 50px;
+  }
+
+  .anotherD2 {
+    color: rgb(174, 217, 255);
+    text-shadow: 2px 0px 2px #000000;
+    font-weight: bold;
+    font-size: 50px;
+    transform: rotate(180deg);
+  }
+  /* 
+  .another {
+    color: aliceblue;
+    text-shadow: 2px 0px 2px #000000;
+    font-weight: bold;
+    font-size: 50px;
+    writing-mode: vertical-rl;
+    text-orientation: upright;
+  }
+
+  .dimension {
+    color: aliceblue;
+    text-shadow: 2px 0px 2px #000000;
+    font-weight: bold;
+    font-size: 50px;
+    writing-mode: vertical-rl;
+    text-orientation: upright;
+  } */
+}
