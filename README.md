@@ -1,5 +1,19 @@
 <details>
- <summary><b>Maandag 14 dec</b></summary>
+ <summary><b>Sprint 3 | Dinsdag 15 dec</b></summary>
+
+ ------------
+ 
+ <p>Ik heb vandaag de focus gelegd op mijn read me helemaal bij te werken</p>
+
+ ------------
+
+</details>
+
+
+
+
+<details>
+ <summary><b>Sprint 3 | Maandag 14 dec</b></summary>
  
 ------------
 <p><b>les opdrachten:</b></p>
@@ -40,10 +54,19 @@
 
 
 <details>
- <summary><b>Vrijdag 11 dec</b></summary>
+ <summary><b>Sprint 2 | Vrijdag 11 dec | Retrospect</b></summary>
  
 ------------
 <p><b>Retrospect:</b></p>
+
+
+
+<img width="5712" height="4284" alt="IMG_3191" src="https://github.com/user-attachments/assets/01f993eb-dd0b-4f20-b469-b82ae9b42d97" />
+<img width="5712" height="4284" alt="IMG_3194" src="https://github.com/user-attachments/assets/34551aa3-12cb-4782-bf16-a80b4351946b" />
+
+
+
+
 
 ------------
 
@@ -61,7 +84,7 @@
 
 
 <details>
-<summary><b>Donderdag 10 dec</b></summary>
+<summary><b>Sprint 2 | Donderdag 10 dec</b></summary>
 
 ------------
 
@@ -88,7 +111,7 @@ En het helpt ook niet dat ik erg eigenwijs ben en het beschamend vind om hulp te
 </details>
 
 <details>
-<summary><b>Woensdag 9 dec</b></summary>
+<summary><b>Sprint 2 | Woensdag 9 dec</b></summary>
 
 ------------
 <b>Website updates:</b>
@@ -114,7 +137,7 @@ En het helpt ook niet dat ik erg eigenwijs ben en het beschamend vind om hulp te
 </details>
 
 <details>
-<summary><b>Dinsdag 8 dec</b></summary>
+<summary><b>Sprint 2 | Dinsdag 8 dec</b></summary>
 
 ------------
 
@@ -134,7 +157,7 @@ En het helpt ook niet dat ik erg eigenwijs ben en het beschamend vind om hulp te
 </details>
 
 <details>
-<summary><b>Maandag 7 dec</b></summary>
+<summary><b>Sprint 2 | Maandag 7 dec</b></summary>
 
 ------------
 <p><b>screen reader test:</b> Tijdens de screenreader testen spreekt mijn screenreader alleen op mijn website Nederlands terwijl mijn html lang op Engels staat geïnstalleerd (en al mijn teksten ook Engels zijn) dus dat klinkt wel bijzonder is is moeilijk te begrijpen T-T .
@@ -143,7 +166,18 @@ Vasillus snapte ook niet helemaal wat er aan de hand was. edit: Toen ik later we
 
 ------------
 
-<p>fotos van dingen teovoegen (bi-weekly geek en dat blad over toegankelijkheid) </p>
+<p>bi-weekly geek </p>
+
+<img width="357" height="267" alt="IMG_3149" src="https://github.com/user-attachments/assets/9bd7f808-0af0-4c3e-b3d8-05acb0fb08e8" />
+<img width="357" height="267" alt="IMG_3151" src="https://github.com/user-attachments/assets/9a6f999e-37cd-4630-90ba-f6cc567caf8a" />
+
+<p> blad over toegankelijkheid, tekst volgt nog</p>
+<img width="267" height="357" alt="IMG_3152" src="https://github.com/user-attachments/assets/c2fc6f30-63e3-414b-adb3-f2d5003e6d57" />
+<img width="267" height="357" alt="IMG_3153" src="https://github.com/user-attachments/assets/b5cabe0b-1bba-4d3a-9fde-51f37b79e4e6" />
+<img width="267" height="357" alt="IMG_3155" src="https://github.com/user-attachments/assets/2a2a3d48-ca09-477a-99d4-8f5553356082" />
+<img width="267" height="357" alt="IMG_3154" src="https://github.com/user-attachments/assets/48831ee3-2a52-489f-8b56-c7fd08f9e423" />
+<img width="267" height="357" alt="IMG_3156" src="https://github.com/user-attachments/assets/31de63c2-a4f3-45d9-b080-af0ec1d7e38f" />
+
 
 
 ------------
@@ -165,7 +199,7 @@ Of heb je wellicht al manieren gevonden om vanuit een solide basis - die voor ie
 
 
 <details>
-<summary><b>Vrijdag 4 dec</b></summary>
+<summary><b>Sprint 2 | Vrijdag 4 dec</b></summary>
 
 ------------
 
@@ -173,6 +207,8 @@ Of heb je wellicht al manieren gevonden om vanuit een solide basis - die voor ie
 <img width="862" height="190" alt="Screenshot 2026-12-04 094416" src="https://github.com/user-attachments/assets/1f1bc1a7-99a5-43a7-af49-0e17010ada42" />
 <img width="855" height="323" alt="Screenshot 2026-12-04 094359" src="https://github.com/user-attachments/assets/5dfa1be4-39d3-461e-b5e4-2374af477a03" />
 <p>Ik heb de alt teksten toegevoegd en ik heb de dubbele footer weg gehaald, toen ik op nieuw keek zag ik dat alle errors zijn opgelost.</p>
+<p>Ik kreeg ook nog als feedback van Thanja dat mijn code bestand een enorme troep was en heel onoverzichtelijk en dat ik dus comments moet toevoegen. Dus ik heb overal comments aan toegevoegd, en het maakt inderdaad mijn code wel een stuk overzichtelijker.</p>
+
 
 ------------
 
@@ -207,7 +243,7 @@ Tijdens het voortgang gesprek had ik nog de tip gekregen om van de kleuren die i
 </details>
 
 <details>
-<summary><b>Donderdag 3 dec</b></summary>
+<summary><b>Sprint 2 | Donderdag 3 dec</b></summary>
 
 ------------
 
@@ -230,7 +266,7 @@ Tijdens het voortgang gesprek had ik nog de tip gekregen om van de kleuren die i
 
 
 <details>
-<summary><b>Woensdag 2 dec</b></summary>
+<summary><b>Sprint 2 | Woensdag 2 dec</b></summary>
 
 ------------
 <p>Vandaag moesten we in de les doormiddel van de screenreader te gebruiken een treinreis bij de ns boeken.</p>
@@ -247,7 +283,7 @@ Tijdens het voortgang gesprek had ik nog de tip gekregen om van de kleuren die i
 </details>
 
 <details>
- <summary><b>Dinsdag 1 dec</b></summary>
+ <summary><b>Sprint 2 | Dinsdag 1 dec</b></summary>
 
  ------------
 
@@ -259,7 +295,7 @@ Tijdens het voortgang gesprek had ik nog de tip gekregen om van de kleuren die i
 </details>
 
 <details>
- <summary><b>Maandag 30 nov</b></summary>
+ <summary><b>Sprint 2 | Maandag 30 nov</b></summary>
 <p><b></b>In de les hebben we een analyse gedaan naar cookie cookie concent</p>
 <img width="500" height="375" alt="cookieanalyse" src="https://github.com/user-attachments/assets/f2f73f53-cbe3-4bb8-b6b0-9c1f066b6e1e" />
 <p>In de les hebben we een analyse gedaan naar cookie cookie concent</p>
@@ -289,24 +325,28 @@ Tijdens het voortgang gesprek had ik nog de tip gekregen om van de kleuren die i
 </details>
 
 <details>
-<summary><b>Vrijdag 27 november</b></summary>
+<summary><b>Sprint 1 | Vrijdag 27 november | Retrospect</b></summary>
 
  ------------
 <p><b>retrospect resulaten</b> Uit het retrospect kwam dat ik wel lekker op weg. En dat ik de focus moet gaan leggen op het responsive maken van mijn website met media queries en grids</p>
 <img width="390" height="110" alt="Screenshot 2026-12-07 103417" src="https://github.com/user-attachments/assets/f7d9e3de-2f95-4785-874c-097f86c75c99" />
-<p><b>zelfevaluatie </b></p>
+<p><b>Retrospect </b></p>
 
 <img width="357" height="267" alt="IMG_2982" src="https://github.com/user-attachments/assets/19575a24-b4d4-4cce-8945-aac5a4edd465" />
 <img width="357" height="267" alt="IMG_2983" src="https://github.com/user-attachments/assets/c9d90dd1-0413-4fdf-acd7-79e639031d9b" />
 <img width="357" height="267" alt="IMG_2980" src="https://github.com/user-attachments/assets/ecb7e84d-4473-4895-974b-618451b825f4" />
 
+ ------------
+<p><b>Zelfevuluatie</b></p>
+
+ 
 
 </details>
 
 
 
 <details>
-<summary><b>Donderdag 26 november</b></summary>
+<summary><b>Sprint 1 | Donderdag 26 november</b></summary>
 
  ------------
 
@@ -327,7 +367,7 @@ Tijdens het voortgang gesprek had ik nog de tip gekregen om van de kleuren die i
 
 
 <details>
-<summary><b>Woensdag 25 november</b></summary>
+<summary><b>Sprint 1 | Woensdag 25 november</b></summary>
 
  ------------
 
@@ -339,7 +379,7 @@ Tijdens het voortgang gesprek had ik nog de tip gekregen om van de kleuren die i
 
 
 <details>
-<summary><b>Dinsdag 24 november</b></summary>
+<summary><b>Sprint 1 | Dinsdag 24 november</b></summary>
 
 ------------
 <p><b>website maken:</b>Ik heb geprobeerd light en dark mode toe te voegen aan mijn website bij de afbeeldingen die ik heb gemaakt. Dit heb ik gedaan door de stappen van oefening 3 van het practicum light en dark toe te passen. Het was me alleen niet gelukt om het gras als achtergrond instellen.
@@ -357,7 +397,7 @@ Tijdens het voortgang gesprek had ik nog de tip gekregen om van de kleuren die i
 
 
 <details>
-<summary><b>Maandag 23 november</b></summary>
+<summary><b>Sprint 1 | Maandag 23 november</b></summary>
 
 ------------
 
@@ -374,7 +414,7 @@ Tijdens het voortgang gesprek had ik nog de tip gekregen om van de kleuren die i
 
 
 <details>
-<summary><b>Vrijdag 20 november</b></summary>
+<summary><b>Sprint 1 | Vrijdag 20 november</b></summary>
 
 ------------
 <b>Practicum CSS grids:</b>
@@ -406,7 +446,7 @@ Tijdens het voortgang gesprek had ik nog de tip gekregen om van de kleuren die i
 
 
 <details>
-<summary><b>Donderdag 19 november</b></summary>
+<summary><b>Sprint 1 | Donderdag 19 november</b></summary>
 
 ------------
 
@@ -437,7 +477,7 @@ Tijdens het voortgang gesprek had ik nog de tip gekregen om van de kleuren die i
 
 
 <details>
-<summary><b>Woensdag 18 november</b></summary>
+<summary><b>Sprint 1 | Woensdag 18 november</b></summary>
 
 ------------
 
@@ -477,7 +517,7 @@ Het is mij niet gelukt om de crazy 8 te maken, ging niet zo goed ben een beetje 
 
 
 <details>
-<summary><b>Dinsdag 17 november</b></summary>
+<summary><b>Sprint 1 | Dinsdag 17 november</b></summary>
 
 ------------
 
@@ -502,7 +542,7 @@ Ik wil uiteindelijk dat het onderwerp van mijn digital garden tekening is omdat 
 
 
 <details>
-<summary><b>Maandag 16 november</b></summary>
+<summary><b>Sprint 1 | Maandag 16 november</b></summary>
 
 ------------
 
@@ -525,7 +565,7 @@ Ik wil uiteindelijk dat het onderwerp van mijn digital garden tekening is omdat 
 
 
 <details>
-<summary><b>Vrijdag 13 november</b></summary>
+<summary><b>Sprint 0 | Vrijdag 13 november</b></summary>
 
 
 ------------
@@ -546,7 +586,7 @@ Ik wil uiteindelijk dat het onderwerp van mijn digital garden tekening is omdat 
 </details>
 
 <details>
-<summary><b>Woensdag 11 november</b></summary>
+<summary><b>Sprint 0 | Woensdag 11 november</b></summary>
 
 ------------
 
@@ -569,7 +609,7 @@ Ik heb inspiratie genomen van bestelzuilen. </p>
 
 
 <details>
-<summary><b>Maandag 9 november</b> </summary>
+<summary><b>Sprint 0 | Maandag 9 november</b> </summary>
 
 ------------
 <p><b>Checkout:</b></p>
