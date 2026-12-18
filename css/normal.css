@@ -71,8 +71,12 @@ header {
  
 }
 
+
+
 header ul {
-     list-style-type: none
+display: flex;
+gap: 2em; 
+list-style-type: none
   
 }
 
@@ -291,6 +295,7 @@ textarea:valid:focus {
 /* navbar */
 ul {
   display: grid;
+
 }
 
 /* images */
