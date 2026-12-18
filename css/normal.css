@@ -52,15 +52,6 @@ html:has([value="dark"]:checked) {
 
 
 
-/* body  */
-{
-  box-sizing: border-box;
-}
-
-body {
-  margin: 0;
-}
-
 /**************************
 * MARK: Header
 **************************/
@@ -99,6 +90,36 @@ header a:hover {
 }
 
 
+
+/**************************
+* MARK: Body
+**************************/
+{
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+}
+/* background image */
+body {
+  font-family: "FT88", system-ui;
+  background-image: light-dark(
+    url(../images/background-light.png),
+    url(../images/background-dark.png)
+  );
+
+  background-size: 30%;
+   background-repeat: repeat;
+
+      @media (max-width: 600px) {
+    background-image: light-dark(
+    url(../images/background_light_mobile.png),
+    url(../images/background_dark_mobile.png)
+  );
+  }
+      }
+    
 
 /**************************
 * MARK: Formulier styling
@@ -349,25 +370,7 @@ ul {
  
 } */
 
-/* background image */
-body {
-  font-family: "FT88", system-ui;
-  background-image: light-dark(
-    url(../images/background-light.png),
-    url(../images/background-dark.png)
-  );
 
-  background-size: 30%;
-   background-repeat: repeat;
-
-      @media (max-width: 600px) {
-    background-image: light-dark(
-    url(../images/background_light_mobile.png),
-    url(../images/background_dark_mobile.png)
-  );
-  }
-      }
-    
 
 
 /**************************

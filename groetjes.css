@@ -1,0 +1,11 @@
+svg {
+  /* Nieuw: de maat op de pagina */
+  display: block;
+  max-height: 90vh;
+  max-width: 90vw;
+  margin: auto;
+
+  fill: rgb(203, 231, 255);
+  stroke: blue;
+  stroke-width: 3;
+}
