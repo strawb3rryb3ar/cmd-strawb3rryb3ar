@@ -1,4 +1,35 @@
 <details>
+ <summary><b>Sprint 3 | Kerstvakantie </b></summary>
+
+ ------------
+
+<p>Dit is een soort verzameling van dingen die ik nog in de kerstvakantie heb gedaan aan mijn website.</p>
+
+
+
+<details>
+<summary><b>25/12/2026</b></summary>
+ 
+ ------------
+ 
+Vandaag heb ik een About Me pagina toegevoegd, hij is vooralsnog wel leeg maar ik ben van plan hem wel later aan te vullen en misschien wil ik mijn formulier ook daarna toe verplaatsen. Ik weet niet of ik dit tijdens dit blok nog ga redden dus misschien laat ik het voor na dit blok. IK had heb veel van de html en css uit mijn index gecopy paste maar niks werkte wat ik niet helemaal begreep. Toen kwam ik er achter dat de mijn css in een mapje zit dus alle fonts en fotos zijn gelinkt met "../" maar sinds dit document niet in een mapje zit is dat dus niet nodig.
+<img width="238" height="113" alt="Screenshot 2026-12-25 110724" src="https://github.com/user-attachments/assets/05ae8880-898c-4730-929e-18f48d91782c" />
+<img width="249" height="112" alt="image" src="https://github.com/user-attachments/assets/34bc183d-9cb5-43d3-8ec7-dd35486a9be2" />
+<p>Verder leek het me wel leuk om een custom cursor te hebben dus die heb ik toegevoegd. Ik heb tot nu toe nog alleen een standaard versie gemaakt, maar ik ga ook nog een pointer maken. Ik heb de code van freecodecamp.org.</p>
+<img width="272" height="47" alt="Screenshot 2026-12-25 121920" src="https://github.com/user-attachments/assets/cc338ef0-376f-4e8a-8e93-36cb794118bb" />
+<img width="68" height="88" alt="image" src="https://github.com/user-attachments/assets/765ea29a-321a-45e8-9d99-72813475dedc" />
+
+</details>
+
+
+
+
+ ------------
+ 
+</details>
+
+
+<details>
  <summary><b>Sprint 3 | Vrijdag 18 dec</b></summary>
 </details>
 
