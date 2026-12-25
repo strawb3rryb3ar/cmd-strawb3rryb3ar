@@ -37,6 +37,8 @@ html {
 
   /* light-dark */
   color-scheme: light dark;
+
+  cursor: url(../images/cursor.png), auto;
 }
 
 /* light-dark */
@@ -292,6 +294,12 @@ ul {
       background: transparent;
       border: 0;
     }
+
+    .flowerbut :hover {
+      transform: translateY(-10px);
+      cursor: pointer;
+    }
+
     img {
       max-width: 100%;
     }
@@ -318,6 +326,10 @@ ul {
       grid-column: 4;
     }
   }
+}
+
+.formiconimg {
+  max-width: 100px;
 }
 
 /* images */

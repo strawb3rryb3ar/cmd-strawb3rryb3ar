@@ -1,0 +1,123 @@
+/**************************
+* MARK: Fonts
+**************************/
+
+@font-face {
+  font-family: "FT88";
+  src: url(fonts/FT88-Serif.woff);
+  font-weight: 400;
+  font-style: normal;
+}
+
+body {
+  font-family: "FT88";
+  background-color: rgb(203, 213, 255);
+}
+
+/**************************
+* MARK: Custom properties
+**************************/
+html {
+  /* formulier styling */
+  --highlight-valid: rgb(255, 238, 0);
+  --highlight-invalid: deeppink;
+
+  /* styling popovers */
+  --bg-popover: #c0c0c0;
+  --shadow-popover:
+    inset -1px -1px #0a0a0a, inset 1px 1px #fff, inset -2px -2px #808080,
+    inset 2px 2px #dfdfdf;
+  --title-bar: linear-gradient(90deg, #000080, #1084d0);
+  /* styling buttons popover */
+  --shadow-button:
+    inset -1px -1px #0a0a0a, inset 1px 1px #fff, inset -2px -2px #808080,
+    inset 2px 2px #dfdfdf;
+  --shadow-button-valid:
+    inset -1px -1px #fff, inset 1px 1px #0a0a0a, inset -2px -2px #dfdfdf,
+    inset 2px 2px #808080;
+  /* content field */
+  --shadow-content:
+    inset -1px -1px #fff, inset 1px 1px #808080, inset -2px -2px #dfdfdf,
+    inset 2px 2px #0a0a0a;
+
+  /* light-dark */
+  color-scheme: light dark;
+
+  /* cursor styling */
+  cursor: url(images/cursor.png), auto;
+}
+
+/* light-dark */
+
+html:has([value="light"]:checked) {
+  color-scheme: light;
+}
+
+html:has([value="dark"]:checked) {
+  color-scheme: dark;
+}
+
+/**************************
+* MARK: Header
+**************************/
+
+/* header styling */
+header {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 1em;
+  padding: 1em;
+  background: var(--title-bar);
+  top: 0;
+  position: sticky;
+  z-index: 10;
+  backdrop-filter: blur(4px);
+}
+
+header ul {
+  display: flex;
+  gap: 2em;
+  list-style-type: none;
+}
+
+header a {
+  font-size: 1.5em;
+  font-weight: 700;
+  text-decoration: none;
+  text-transform: uppercase;
+  color: white;
+}
+
+header a:hover {
+  text-decoration: underline;
+}
+
+/**************************
+* MARK: Body
+**************************/
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+}
+/* background image */
+body {
+  font-family: "FT88", system-ui;
+  background-image: light-dark(
+    url(images/background-light.png),
+    url(images/background-dark.png)
+  );
+
+  background-size: 30%;
+  background-repeat: repeat;
+
+  @media (max-width: 600px) {
+    background-image: light-dark(
+      url(images/background_light_mobile.png),
+      url(images/background_dark_mobile.png)
+    );
+  }
+}
