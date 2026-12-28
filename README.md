@@ -31,6 +31,14 @@ Vandaag heb ik een About Me pagina toegevoegd, hij is vooralsnog wel leeg maar i
 
 <details>
  <summary><b>Sprint 3 | Vrijdag 18 dec</b></summary>
+
+
+<p>Vandaag hadden we tijdens de les een mini workshop waarmee we een kerstkaart moesten coderen, ik ben erg blij dat dit eenm workshop was waarmee we de stappen gewoon konden volgen/copieeren want ik vond het allemaal best ingewikkeld.</p>
+<img width="595" height="323" alt="image" src="https://github.com/user-attachments/assets/322b030d-bf7d-4b4d-9b1f-9eb57a4896e2"/>
+<p>Tijdens het voortgang gesprek heb ik eindelijk om hulp gevraagd voor de grids omdat ik er gewoon niet lekker uit kom. Na het gesprek heb ik dus met Justus er voor gezeten en heeft hij hegt allemaal uitgelegd waardoor ik het eindelijk (redelijk) begrijp. En nu is mijn website dus (eindelijk) responsive!!</p>
+ <img width="478" height="229" alt="Screenshot 2026-12-25 102151" src="https://github.com/user-attachments/assets/2e985311-538c-4c99-a056-c9ff3ec544cf" />
+ <p> De header is alleen nog niet responsive dus ik denk dat ik die ook in een grid moet gaan zetten</p>
+
 </details>
 
 
@@ -40,7 +48,7 @@ Vandaag heb ik een About Me pagina toegevoegd, hij is vooralsnog wel leeg maar i
  ------------
 **Website updates**
 
-<p><b>Header:</b> Ik had toch een nieuw idee voor mijn website, en dat is het toevoegen van een header, dat leek me handig omdat mijn website door de lyrics opdracht nu sowieso nieuwe paginas er aan gelinkt gaat hebben. Om de header te maken ben ik terug gaan kijken naar de code van het 'Practicum Position + Dialogs</p>
+<p><b>Header:</b> Ik had toch een nieuw idee voor mijn website, en dat is het toevoegen van een header, dat leek me handig omdat mijn website door de lyrics opdracht nu sowieso nieuwe paginas er aan gelinkt gaat hebben. Om de header te maken ben ik terug gaan kijken naar de code van het 'Practicum Position + Dialogs'</p>
 <img width="196" height="403" alt="image" src="https://github.com/user-attachments/assets/75357b1f-710d-4820-84a2-ca29228c1e0c"/>
 
 <p><b>Achtergrond:</b> Ik heb de achtergrond een beetje aangepast en een poging gedaan om hem ook op mobiel werkend te krijgen. Ik heb 2 nieuwe versies gemaakt van mijn achtergrond voor mobiel omdat je op mobiel alleen maar een witte achtergrond ziet. Ik heb het gedaan met mediaquery, ik ben alleen bang dat ik het alsnog verkeerd heb gedaan omdat zelfs na de aanpassingen de mobiele website nog steeds geen achtergrond heeft. Maar wellicht komt het omdat de site nog steeds niet responsieve is.</p>
@@ -71,15 +79,23 @@ Vandaag heb ik een About Me pagina toegevoegd, hij is vooralsnog wel leeg maar i
 
 **Waarom is het goed om een grid in je ontwerp toe te passen? Noem een reden voor de ontwerper en een voor de bezoeker.**
 <p>Het is goed im een grid toe te passen in je ontwerp als
-ontwerper:
-bezoeker: 
+ Voor de bezoeker is het fijn dat er grids zijn zodat ze op elk apparaat wat ze hebben op een fijne manier de website kunnen gebruiken.
+ Verder denk ik dat voor de ontwerper en bezoeker er een beetje dezelfde voordelen aan zitten. Grids zorgen ook voor hierachie en structuur wat alles gewoon een stuk overzichtelijker maakt.
 </p>
 
 **Noem drie manieren om chaos in je ontwerp te voorkomen.**
-<p>1. Grids 2.</p>
+<p>(ik vind dit eigenlijk een best moeilijke vraag om te beantwoorden omdat ik niet precies weet hoe het bedoeld word. Als ik aan chaos oplossen denk denk ik vooral aan hierarchie en structuur dus benoem ik maar manieren om dat toe te voegen aan de website. Misschien heb ik het verkeerd geïnterpreteerd.) </p>
+<ol>
+ <li>Grid, grids geven de website structuur en hiërarchie </li>
+
+<li>Witruimte, door voldoende witruimte te hebben zorgt ook weer voor structuur en hiërarchie </li>
+
+<li>Lettergrootte, door titels, kopjes en tekst allemaal een andere waarde te geven geeft ook structuur en hiërarchie </li>
+</ol>
 
 **Hoeveel gekkigheid moet er in je werk zitten**
-<p>Zoveel als je wilt? Ik snap niet helemaal wat er met deze vraag word bedoelt heel eerlijk gezegd.</p>
+<p>Zoveel als je wilt? Ik snap niet helemaal wat er met deze vraag word bedoelt heel eerlijk gezegd.
+Ligt aan het onderwerp en doel van de website?</p>
 
 </details>
 
@@ -112,8 +128,10 @@ bezoeker:
  <summary><b>Sprint 3 | Maandag 14 dec</b></summary>
  
 ------------
-<p><b>les opdrachten:</b></p>
-ik moet de dingem van de les nog ff toevoegen
+**Play the rules:**
+<p>Ik heb gekozen voor 'Intergalactic - Beastie Boys' Ik heb voor dit nummer gekozen omdat heel robotisch (?) is en ik het wel vind passen bij het Windows 98 en pixel stijl waar ik voor ga bij mijn website. Verder sprak dit nummer mij ook het meest aan van alle nummers waar we uit konden kiezen omdat wel iets is waar ik zelf ook naar zou luisteren.
+Ik heb het refrein gekozen als tekst gedeelte die ik wil verwerken in de lyrics opdracht omdat ik dat stuk van het lied het best vind passen bij mijn site.</p>
+(fotos toevoegenvan schetsen)
 
 ------------
 
@@ -122,27 +140,28 @@ ik moet de dingem van de les nog ff toevoegen
 **Leg uit wat er met de volgende termen bedoeld wordt: kerning, tracking, leading, flush-left, flush-right, centered, justified, indent, outdent, modular scale, movable type, focus punt, vijf soorten contrast, spatial tension.**
 <p>
  <ul>
-  <li>Kerning</li>
-  <li>Leading</li>
-   <li>flush-left</li>
-   <li>flush-right</li>
-  <li>centered</li>
-  <li>justified</li>
-  <li>indent</li>
-  <li>outdent</li>
-  <li>modular scale</li>
-  <li>Movable type</li>
-  <li>Focus punt</li>  
-  <li>vijf soorten contrast</li>
-  <li>spatial tension</li>
+  <li>Kerning: Kerning is het proces waarbij de afstand tussen twee specifieke tekens, of lettervormen, in een lettertype wordt aangepast om een visueel gebalanceerde en harmonieuze tekst te krijgen</li>
+  <li>Tracking: Tracking is de ruimte tussen de letters in een woord</li>
+  <li>Leading: Leading is de verticale witruimte tussen opeenvolgende tekstregels.</li>
+  <li>Flush-left: Elke regel van de tekst begint strak langs de linker marge, terwijl de rechterkant ongelijk (kartelig) eindigt. </li>
+  <li>Flush-right: Elke regel van de tekst eindigt strak langs de rechter marge, terwijl de rechterkant linker (kartelig) begint </li>
+  <li>Centered: Centered zorgt ervoor dat de tekst in het midden staat maar de regels lopen niet van marge tot marge en zijn dus gekarteld. </li>
+  <li>justified: Justified zorgt ervoor dat de tekst regels helemaal recht van de linker tot rechter marge lopen zonder kartels.</li>
+  <li>Indent: Schuift tekst verder naar binnen</li>
+  <li>Outdent: Schuift de tekst terug naar de marge of een vorig niveau.</li>
+  <li>Modular scale: is een getallenreeks waarbij elke stap groter of kleiner wordt door een basisgrootte te vermenigvuldigen of te delen met een vaste verhouding, waardoor de visuele hiërarchie harmonieus blijft</li>
+  <li>Movable type: Een losse letter of drukletter is een gesneden of gegoten letter die wordt gebruikt in een drukpers om boeken te drukken. </li>
+  <li>Focus punt: een punt waar de focus op ligt (?) </li>  
+  <li>Vijf soorten contrast: </li>
+  <li>Spatial tension: </li>
  </ul>
 </p>
 
 **Wat is jouw ideale regellengte (measure)**
-<p>antwoord</p>
+<p>Ik zou niet zeggen dat ik weet welke exacte regellengte ik fijn vind, ik weet wel dat ik een voorkeur heb voor kortere regels omdat dat makkelijker is om in een oopgopslag te lezen zonder te veel op zij te moeten kijken.</p>
 
 **Als je in een ontwerp maar één variabele tot je beschikking had om hiërarchie aan te brengen (grootte, plaatsing, spacing, lettersoorten), welke zou je dan gebruiken en waarom?**
-<p>Ik denk dat ik dan voor </p>
+<p>Ik denk dat ik dan voor plaatsing zou gaan omdat door dingen op andere plekken te plaatsen je als nog een soort volgorde kan creeeren en kan laten wat wel en niet bij elkaar hoort.</p>
 
 ------------
 
